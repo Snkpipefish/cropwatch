@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-11-28T02:59:43+00:00",
+  "built_utc": "2026-11-28T17:15:11+00:00",
   "built_by": "cloud",
   "price": {
     "asof": "2026-11-27",
@@ -226,7 +226,7 @@
     }
   },
   "frost": {
-    "asof": "2026-11-27",
+    "asof": "2026-11-28",
     "window_active": false,
     "min_temp_14d": 17.5,
     "coldest_date": "2026-11-17",
