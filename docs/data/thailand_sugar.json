@@ -148,10 +148,10 @@
       },
       {
         "date": "2026-09-01",
-        "oni": 2.46
+        "oni": 2.51
       }
     ],
-    "latest_oni": 2.46,
+    "latest_oni": 2.51,
     "state": "El Niño",
     "strength": "svært sterk",
     "trend": "stigende"
@@ -220,13 +220,13 @@
       }
     ],
     "current": {
-      "phase": "Vekst (regnsesong)",
-      "color": "#22c55e",
-      "month_in_phase": 7,
-      "phase_length": 7
+      "phase": "Høsting (knusesesong)",
+      "color": "#f59e0b",
+      "month_in_phase": 1,
+      "phase_length": 5
     },
-    "today_month": 11,
-    "today_fraction": 0.9139,
+    "today_month": 12,
+    "today_fraction": 0.9167,
     "phases": [
       {
         "name": "Vekst (regnsesong)",
@@ -4173,19 +4173,24 @@
             "doy": 334,
             "cumulative_mm": 1391.8,
             "baseline_mm": 1645.49
+          },
+          {
+            "doy": 335,
+            "cumulative_mm": 1393.1,
+            "baseline_mm": 1645.65
           }
         ],
         "latest": {
-          "doy": 334,
-          "cumulative_mm": 1391.8,
-          "baseline_mm": 1645.49
+          "doy": 335,
+          "cumulative_mm": 1393.1,
+          "baseline_mm": 1645.65
         },
         "ratio_to_normal": 0.85,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3210.9,
+        "total_gdd": 3219.7,
         "series": [
           {
             "date": "2026-01-01",
@@ -5505,23 +5510,27 @@
           },
           {
             "date": "2026-11-26",
-            "gdd_cumulative": 3182.4
+            "gdd_cumulative": 3182.5
           },
           {
             "date": "2026-11-27",
-            "gdd_cumulative": 3189.9
+            "gdd_cumulative": 3190.0
           },
           {
             "date": "2026-11-28",
-            "gdd_cumulative": 3197.2
+            "gdd_cumulative": 3197.3
           },
           {
             "date": "2026-11-29",
-            "gdd_cumulative": 3203.4
+            "gdd_cumulative": 3203.5
           },
           {
             "date": "2026-11-30",
             "gdd_cumulative": 3210.9
+          },
+          {
+            "date": "2026-12-01",
+            "gdd_cumulative": 3219.7
           }
         ]
       },
@@ -14767,21 +14776,26 @@
           },
           {
             "doy": 334,
-            "cumulative_mm": 1194.1,
+            "cumulative_mm": 1198.5,
             "baseline_mm": 1440.74
+          },
+          {
+            "doy": 335,
+            "cumulative_mm": 1199.6,
+            "baseline_mm": 1441.91
           }
         ],
         "latest": {
-          "doy": 334,
-          "cumulative_mm": 1194.1,
-          "baseline_mm": 1440.74
+          "doy": 335,
+          "cumulative_mm": 1199.6,
+          "baseline_mm": 1441.91
         },
         "ratio_to_normal": 0.83,
         "status": "yellow"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3808.2,
+        "total_gdd": 3817.6,
         "series": [
           {
             "date": "2026-01-01",
@@ -16101,23 +16115,27 @@
           },
           {
             "date": "2026-11-26",
-            "gdd_cumulative": 3770.6
+            "gdd_cumulative": 3770.8
           },
           {
             "date": "2026-11-27",
-            "gdd_cumulative": 3780.4
+            "gdd_cumulative": 3780.6
           },
           {
             "date": "2026-11-28",
-            "gdd_cumulative": 3790.1
+            "gdd_cumulative": 3790.3
           },
           {
             "date": "2026-11-29",
-            "gdd_cumulative": 3798.9
+            "gdd_cumulative": 3799.1
           },
           {
             "date": "2026-11-30",
-            "gdd_cumulative": 3808.2
+            "gdd_cumulative": 3808.1
+          },
+          {
+            "date": "2026-12-01",
+            "gdd_cumulative": 3817.6
           }
         ]
       },
@@ -16128,7 +16146,7 @@
         "status": "green"
       },
       "drought_stress": {
-        "longest_dry_streak": 12,
+        "longest_dry_streak": 11,
         "window_days": 30,
         "status": "yellow"
       }
@@ -20057,19 +20075,34 @@
             "doy": 332,
             "cumulative_mm": 2036.7,
             "baseline_mm": 1978.28
+          },
+          {
+            "doy": 333,
+            "cumulative_mm": 2036.7,
+            "baseline_mm": 1979.22
+          },
+          {
+            "doy": 334,
+            "cumulative_mm": 2036.7,
+            "baseline_mm": 1980.55
+          },
+          {
+            "doy": 335,
+            "cumulative_mm": 2037.4,
+            "baseline_mm": 1981.99
           }
         ],
         "latest": {
-          "doy": 332,
-          "cumulative_mm": 2036.7,
-          "baseline_mm": 1978.28
+          "doy": 335,
+          "cumulative_mm": 2037.4,
+          "baseline_mm": 1981.99
         },
         "ratio_to_normal": 1.03,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3311.1,
+        "total_gdd": 3337.1,
         "series": [
           {
             "date": "2026-01-01",
@@ -21385,7 +21418,7 @@
           },
           {
             "date": "2026-11-25",
-            "gdd_cumulative": 3284.5
+            "gdd_cumulative": 3284.4
           },
           {
             "date": "2026-11-26",
@@ -21397,7 +21430,19 @@
           },
           {
             "date": "2026-11-28",
-            "gdd_cumulative": 3311.1
+            "gdd_cumulative": 3311.0
+          },
+          {
+            "date": "2026-11-29",
+            "gdd_cumulative": 3319.2
+          },
+          {
+            "date": "2026-11-30",
+            "gdd_cumulative": 3328.1
+          },
+          {
+            "date": "2026-12-01",
+            "gdd_cumulative": 3337.1
           }
         ]
       },
@@ -21408,14 +21453,14 @@
         "status": "green"
       },
       "drought_stress": {
-        "longest_dry_streak": 8,
+        "longest_dry_streak": 11,
         "window_days": 30,
-        "status": "green"
+        "status": "yellow"
       }
     }
   },
   "last_run": {
-    "ndvi": "2026-11-30T16:44:02.711941",
-    "weather": "2026-11-30T16:48:41.356675"
+    "ndvi": "2026-12-01T23:38:14.939946",
+    "weather": "2026-12-01T23:42:24.630063"
   }
 }
