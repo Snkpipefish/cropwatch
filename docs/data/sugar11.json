@@ -1,12 +1,22 @@
 {
-  "built_utc": "2026-12-01T06:16:19+00:00",
+  "built_utc": "2026-12-02T06:18:32+00:00",
+  "built_by": "cloud",
   "price": {
-    "asof": "2026-11-30",
-    "close": 18.68,
-    "chg_5d_pct": 5.78,
-    "pct_1y": 88.4,
+    "asof": "2026-12-01",
+    "close": 18.3,
+    "chg_5d_pct": 3.92,
+    "pct_1y": 86.0,
     "spark": [
-      14.82,
+      14.58,
+      14.55,
+      14.5,
+      14.43,
+      14.66,
+      15.01,
+      15.04,
+      15.15,
+      15.57,
+      16.45,
       16.47,
       16.73,
       16.42,
@@ -16,7 +26,7 @@
       17.47,
       17.55,
       17.52,
-      17.6,
+      17.61,
       17.65,
       17.27,
       17.59,
@@ -27,14 +37,7 @@
       18.7,
       18.07,
       18.07,
-      18.02,
       18.1,
-      18.02,
-      18.01,
-      18.04,
-      18.12,
-      18.09,
-      18.08,
       18.4,
       18.73,
       18.15,
@@ -42,7 +45,7 @@
       17.94,
       17.97,
       17.42,
-      17.4,
+      17.36,
       17.48,
       17.59,
       17.75,
@@ -54,7 +57,6 @@
       18.94,
       19.93,
       20.73,
-      20.78,
       20.82,
       20.83,
       20.15,
@@ -88,53 +90,27 @@
       18.17,
       18.04,
       17.16,
-      17.07,
+      17.03,
       17.61,
       17.66,
       18.34,
-      18.81,
-      18.8,
       18.77,
-      18.68
+      18.68,
+      18.3
     ]
   },
   "brl": {
-    "asof": "2026-11-23",
-    "source": "FRED",
-    "usdbrl": 5.9847,
-    "chg_5d_pct": 3.72,
-    "pct_3y": 95.2
-  },
-  "ethanol": {
-    "asof": "2026-10-30",
-    "eth_brl_liter": 4.11,
-    "ratio_pct_3y": 92.9
-  },
-  "unica": {
-    "asof": "2026-11-16",
-    "period": null,
-    "crop_year": "2026/2027",
-    "mix_sugar_pct": 46.56,
-    "mix_sugar_pct_prev": 52.77,
-    "sugar_production_yoy_pct": -10.29,
-    "crush_yoy_pct": 1.81
-  },
-  "india": {
-    "asof": "2026-03-01",
-    "exports_12m_yoy_pct": 43.7
-  },
-  "cot": {
-    "asof": "2026-11-17",
-    "mm_net": 187043,
-    "open_interest": 1144499,
-    "pct_52w": 76.5,
-    "extreme": false
+    "asof": "2026-12-02",
+    "source": "Yahoo",
+    "usdbrl": 5.5765,
+    "chg_5d_pct": -5.55,
+    "pct_3y": 71.5
   },
   "enso": {
     "asof": "2026-09-01",
     "state": "El Niño",
     "strength": "svært sterk",
-    "oni": 2.46,
+    "oni": 2.51,
     "trend": "stigende",
     "series": [
       {
@@ -231,7 +207,7 @@
       },
       {
         "date": "2026-09-01",
-        "oni": 2.46
+        "oni": 2.51
       }
     ]
   },
@@ -250,18 +226,43 @@
     }
   },
   "frost": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "window_active": false,
-    "min_temp_14d": 17.5,
-    "coldest_date": "2026-11-17",
+    "min_temp_14d": 18.4,
+    "coldest_date": "2026-11-27",
     "frost_days_30d": 0,
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
+  },
+  "ethanol": {
+    "asof": "2026-10-30",
+    "eth_brl_liter": 4.11,
+    "ratio_pct_3y": 92.9
+  },
+  "unica": {
+    "asof": "2026-11-16",
+    "period": null,
+    "crop_year": "2026/2027",
+    "mix_sugar_pct": 46.56,
+    "mix_sugar_pct_prev": 52.77,
+    "sugar_production_yoy_pct": -10.29,
+    "crush_yoy_pct": 1.81
+  },
+  "india": {
+    "asof": "2026-03-01",
+    "exports_12m_yoy_pct": 43.7
+  },
+  "cot": {
+    "asof": "2026-11-17",
+    "mm_net": 187043,
+    "open_interest": 1144499,
+    "pct_52w": 76.5,
+    "extreme": false
   },
   "bedrock": {
     "asof": "2026-12-01",
@@ -281,7 +282,7 @@
     }
   },
   "pressure": {
-    "brl": 1,
+    "brl": -1,
     "ethanol": -1,
     "unica": 1,
     "india": -1,
