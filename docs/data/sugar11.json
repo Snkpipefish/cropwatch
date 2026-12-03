@@ -1,12 +1,11 @@
 {
-  "built_utc": "2026-12-02T19:59:45+00:00",
+  "built_utc": "2026-12-03T06:21:26+00:00",
   "price": {
-    "asof": "2026-12-01",
-    "close": 18.3,
-    "chg_5d_pct": -0.22,
-    "pct_1y": 84.9,
+    "asof": "2026-12-02",
+    "close": 18.12,
+    "chg_5d_pct": -3.67,
+    "pct_1y": 81.3,
     "spark": [
-      16.47,
       16.73,
       16.42,
       16.82,
@@ -95,7 +94,8 @@
       18.8,
       18.77,
       18.68,
-      18.3
+      18.3,
+      18.12
     ]
   },
   "brl": {
@@ -250,21 +250,21 @@
     }
   },
   "frost": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "window_active": false,
-    "min_temp_14d": 18.4,
-    "coldest_date": "2026-11-27",
+    "min_temp_14d": 18.0,
+    "coldest_date": "2026-12-03",
     "frost_days_30d": 0,
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
   },
   "bedrock": {
-    "asof": "2026-12-02",
+    "asof": "2026-12-03",
     "latest_setup": {
       "direction": "buy",
       "score": 11.0,
