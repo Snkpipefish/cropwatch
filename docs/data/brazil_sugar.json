@@ -7,10 +7,6 @@
   "enso": {
     "series": [
       {
-        "date": "2023-10-01",
-        "oni": 1.74
-      },
-      {
         "date": "2023-11-01",
         "oni": 1.9
       },
@@ -149,9 +145,13 @@
       {
         "date": "2026-09-01",
         "oni": 2.51
+      },
+      {
+        "date": "2026-10-01",
+        "oni": 2.73
       }
     ],
-    "latest_oni": 2.51,
+    "latest_oni": 2.73,
     "state": "El Niño",
     "strength": "svært sterk",
     "trend": "stigende"
@@ -226,7 +226,7 @@
       "phase_length": 4
     },
     "today_month": 12,
-    "today_fraction": 0.922,
+    "today_fraction": 0.9247,
     "phases": [
       {
         "name": "Vekst (regnsesong)",
@@ -282,20 +282,20 @@
           {
             "date": "2018-11-09",
             "value": 0.5262,
-            "baseline": 0.2711,
-            "anomaly": 0.2551
+            "baseline": 0.2726,
+            "anomaly": 0.2536
           },
           {
             "date": "2018-11-17",
             "value": 0.4708,
-            "baseline": 0.2601,
-            "anomaly": 0.2107
+            "baseline": 0.2622,
+            "anomaly": 0.2086
           },
           {
             "date": "2018-11-25",
             "value": 0.2918,
-            "baseline": 0.2531,
-            "anomaly": 0.0387
+            "baseline": 0.2556,
+            "anomaly": 0.0362
           },
           {
             "date": "2018-12-03",
@@ -558,20 +558,20 @@
           {
             "date": "2019-11-09",
             "value": 0.3152,
-            "baseline": 0.2859,
-            "anomaly": 0.0293
+            "baseline": 0.2868,
+            "anomaly": 0.0284
           },
           {
             "date": "2019-11-17",
             "value": 0.3152,
-            "baseline": 0.2755,
-            "anomaly": 0.0397
+            "baseline": 0.2769,
+            "anomaly": 0.0383
           },
           {
             "date": "2019-11-25",
             "value": 0.3192,
-            "baseline": 0.2579,
-            "anomaly": 0.0613
+            "baseline": 0.2601,
+            "anomaly": 0.0591
           },
           {
             "date": "2019-12-03",
@@ -834,20 +834,20 @@
           {
             "date": "2020-11-08",
             "value": 0.2376,
-            "baseline": 0.2962,
-            "anomaly": -0.0586
+            "baseline": 0.2967,
+            "anomaly": -0.0591
           },
           {
             "date": "2020-11-16",
             "value": 0.2376,
-            "baseline": 0.2864,
-            "anomaly": -0.0488
+            "baseline": 0.2874,
+            "anomaly": -0.0498
           },
           {
             "date": "2020-11-24",
             "value": 0.2343,
-            "baseline": 0.2696,
-            "anomaly": -0.0353
+            "baseline": 0.2714,
+            "anomaly": -0.0371
           },
           {
             "date": "2020-12-02",
@@ -1110,20 +1110,20 @@
           {
             "date": "2021-11-09",
             "value": 0.3963,
-            "baseline": 0.2826,
-            "anomaly": 0.1137
+            "baseline": 0.2836,
+            "anomaly": 0.1127
           },
           {
             "date": "2021-11-17",
             "value": 0.3963,
-            "baseline": 0.2735,
-            "anomaly": 0.1228
+            "baseline": 0.275,
+            "anomaly": 0.1213
           },
           {
             "date": "2021-11-25",
             "value": 0.2014,
-            "baseline": 0.2633,
-            "anomaly": -0.0619
+            "baseline": 0.2653,
+            "anomaly": -0.0639
           },
           {
             "date": "2021-12-03",
@@ -1386,20 +1386,20 @@
           {
             "date": "2022-11-09",
             "value": 0.2069,
-            "baseline": 0.294,
-            "anomaly": -0.0871
+            "baseline": 0.2946,
+            "anomaly": -0.0877
           },
           {
             "date": "2022-11-17",
             "value": 0.2126,
-            "baseline": 0.2913,
-            "anomaly": -0.0787
+            "baseline": 0.292,
+            "anomaly": -0.0794
           },
           {
             "date": "2022-11-25",
             "value": 0.1834,
-            "baseline": 0.2769,
-            "anomaly": -0.0935
+            "baseline": 0.2783,
+            "anomaly": -0.0949
           },
           {
             "date": "2022-12-03",
@@ -1662,20 +1662,20 @@
           {
             "date": "2023-11-09",
             "value": 0.3262,
-            "baseline": 0.2875,
-            "anomaly": 0.0387
+            "baseline": 0.2884,
+            "anomaly": 0.0378
           },
           {
             "date": "2023-11-17",
             "value": 0.2552,
-            "baseline": 0.2819,
-            "anomaly": -0.0267
+            "baseline": 0.283,
+            "anomaly": -0.0278
           },
           {
             "date": "2023-11-25",
             "value": 0.2274,
-            "baseline": 0.2717,
-            "anomaly": -0.0443
+            "baseline": 0.2733,
+            "anomaly": -0.0459
           },
           {
             "date": "2023-12-03",
@@ -1938,20 +1938,20 @@
           {
             "date": "2024-11-08",
             "value": 0.2278,
-            "baseline": 0.2984,
-            "anomaly": -0.0706
+            "baseline": 0.2988,
+            "anomaly": -0.071
           },
           {
             "date": "2024-11-16",
             "value": 0.2032,
-            "baseline": 0.2858,
-            "anomaly": -0.0826
+            "baseline": 0.2868,
+            "anomaly": -0.0836
           },
           {
             "date": "2024-11-24",
             "value": 0.2918,
-            "baseline": 0.267,
-            "anomaly": 0.0248
+            "baseline": 0.2689,
+            "anomaly": 0.0229
           },
           {
             "date": "2024-12-02",
@@ -2214,20 +2214,20 @@
           {
             "date": "2025-11-09",
             "value": 0.2861,
-            "baseline": 0.2939,
-            "anomaly": -0.0078
+            "baseline": 0.2945,
+            "anomaly": -0.0084
           },
           {
             "date": "2025-11-17",
             "value": 0.1895,
-            "baseline": 0.2884,
-            "anomaly": -0.0989
+            "baseline": 0.2893,
+            "anomaly": -0.0998
           },
           {
             "date": "2025-11-25",
             "value": 0.1895,
-            "baseline": 0.2721,
-            "anomaly": -0.0826
+            "baseline": 0.2737,
+            "anomaly": -0.0842
           },
           {
             "date": "2025-12-03",
@@ -2492,13 +2492,19 @@
             "value": 0.2693,
             "baseline": 0.2936,
             "anomaly": -0.0243
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.3078,
+            "baseline": 0.2809,
+            "anomaly": 0.0269
           }
         ],
         "latest": {
-          "date": "2026-11-09",
-          "value": 0.2693,
-          "baseline": 0.2936,
-          "anomaly": -0.0243
+          "date": "2026-11-17",
+          "value": 0.3078,
+          "baseline": 0.2809,
+          "anomaly": 0.0269
         },
         "status": "green"
       },
@@ -4181,26 +4187,31 @@
           },
           {
             "doy": 336,
-            "cumulative_mm": 1256.1,
+            "cumulative_mm": 1256.0,
             "baseline_mm": 862.18
           },
           {
             "doy": 337,
-            "cumulative_mm": 1266.8,
+            "cumulative_mm": 1257.6,
             "baseline_mm": 869.52
+          },
+          {
+            "doy": 338,
+            "cumulative_mm": 1262.8,
+            "baseline_mm": 880.26
           }
         ],
         "latest": {
-          "doy": 337,
-          "cumulative_mm": 1266.8,
-          "baseline_mm": 869.52
+          "doy": 338,
+          "cumulative_mm": 1262.8,
+          "baseline_mm": 880.26
         },
-        "ratio_to_normal": 1.46,
+        "ratio_to_normal": 1.43,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 1791.2,
+        "total_gdd": 1800.0,
         "series": [
           {
             "date": "2026-01-01",
@@ -5532,23 +5543,27 @@
           },
           {
             "date": "2026-11-29",
-            "gdd_cumulative": 1763.1
+            "gdd_cumulative": 1763.2
           },
           {
             "date": "2026-11-30",
-            "gdd_cumulative": 1770.5
+            "gdd_cumulative": 1770.7
           },
           {
             "date": "2026-12-01",
-            "gdd_cumulative": 1777.9
+            "gdd_cumulative": 1778.1
           },
           {
             "date": "2026-12-02",
-            "gdd_cumulative": 1785.2
+            "gdd_cumulative": 1786.1
           },
           {
             "date": "2026-12-03",
-            "gdd_cumulative": 1791.2
+            "gdd_cumulative": 1793.4
+          },
+          {
+            "date": "2026-12-04",
+            "gdd_cumulative": 1800.0
           }
         ]
       },
@@ -5607,20 +5622,20 @@
           {
             "date": "2018-11-09",
             "value": 0.5412,
-            "baseline": 0.1826,
-            "anomaly": 0.3586
+            "baseline": 0.1813,
+            "anomaly": 0.3599
           },
           {
             "date": "2018-11-17",
             "value": 0.3092,
-            "baseline": 0.1987,
-            "anomaly": 0.1105
+            "baseline": 0.1966,
+            "anomaly": 0.1126
           },
           {
             "date": "2018-11-25",
             "value": 0.1553,
-            "baseline": 0.208,
-            "anomaly": -0.0527
+            "baseline": 0.2054,
+            "anomaly": -0.0501
           },
           {
             "date": "2018-12-03",
@@ -5883,20 +5898,20 @@
           {
             "date": "2019-11-09",
             "value": 0.1469,
-            "baseline": 0.2073,
-            "anomaly": -0.0604
+            "baseline": 0.205,
+            "anomaly": -0.0581
           },
           {
             "date": "2019-11-17",
             "value": 0.1469,
-            "baseline": 0.2234,
-            "anomaly": -0.0765
+            "baseline": 0.2203,
+            "anomaly": -0.0734
           },
           {
             "date": "2019-11-25",
             "value": 0.1675,
-            "baseline": 0.2147,
-            "anomaly": -0.0472
+            "baseline": 0.2118,
+            "anomaly": -0.0443
           },
           {
             "date": "2019-12-03",
@@ -6159,20 +6174,20 @@
           {
             "date": "2020-11-08",
             "value": 0.1422,
-            "baseline": 0.2073,
-            "anomaly": -0.0651
+            "baseline": 0.2049,
+            "anomaly": -0.0627
           },
           {
             "date": "2020-11-16",
             "value": 0.1655,
-            "baseline": 0.2148,
-            "anomaly": -0.0493
+            "baseline": 0.212,
+            "anomaly": -0.0465
           },
           {
             "date": "2020-11-24",
             "value": 0.3424,
-            "baseline": 0.2031,
-            "anomaly": 0.1393
+            "baseline": 0.2007,
+            "anomaly": 0.1417
           },
           {
             "date": "2020-12-02",
@@ -6435,20 +6450,20 @@
           {
             "date": "2021-11-09",
             "value": 0.1363,
-            "baseline": 0.2074,
-            "anomaly": -0.0711
+            "baseline": 0.2051,
+            "anomaly": -0.0688
           },
           {
             "date": "2021-11-17",
             "value": 0.1363,
-            "baseline": 0.2235,
-            "anomaly": -0.0872
+            "baseline": 0.2204,
+            "anomaly": -0.0841
           },
           {
             "date": "2021-11-25",
             "value": 0.1863,
-            "baseline": 0.2134,
-            "anomaly": -0.0271
+            "baseline": 0.2106,
+            "anomaly": -0.0243
           },
           {
             "date": "2021-12-03",
@@ -6711,20 +6726,20 @@
           {
             "date": "2022-11-09",
             "value": 0.257,
-            "baseline": 0.1966,
-            "anomaly": 0.0604
+            "baseline": 0.1947,
+            "anomaly": 0.0623
           },
           {
             "date": "2022-11-17",
             "value": 0.257,
-            "baseline": 0.2106,
-            "anomaly": 0.0464
+            "baseline": 0.208,
+            "anomaly": 0.049
           },
           {
             "date": "2022-11-25",
             "value": 0.2287,
-            "baseline": 0.2071,
-            "anomaly": 0.0216
+            "baseline": 0.2045,
+            "anomaly": 0.0242
           },
           {
             "date": "2022-12-03",
@@ -6987,20 +7002,20 @@
           {
             "date": "2023-11-09",
             "value": 0.1743,
-            "baseline": 0.1871,
-            "anomaly": -0.0128
+            "baseline": 0.1855,
+            "anomaly": -0.0112
           },
           {
             "date": "2023-11-17",
             "value": 0.567,
-            "baseline": 0.2023,
-            "anomaly": 0.3647
+            "baseline": 0.2,
+            "anomaly": 0.367
           },
           {
             "date": "2023-11-25",
             "value": 0.1847,
-            "baseline": 0.1931,
-            "anomaly": -0.0084
+            "baseline": 0.1911,
+            "anomaly": -0.0064
           },
           {
             "date": "2023-12-03",
@@ -7263,20 +7278,20 @@
           {
             "date": "2024-11-08",
             "value": 0.1527,
-            "baseline": 0.2065,
-            "anomaly": -0.0538
+            "baseline": 0.2041,
+            "anomaly": -0.0514
           },
           {
             "date": "2024-11-16",
             "value": 0.1527,
-            "baseline": 0.2207,
-            "anomaly": -0.068
+            "baseline": 0.2177,
+            "anomaly": -0.065
           },
           {
             "date": "2024-11-24",
             "value": 0.215,
-            "baseline": 0.2112,
-            "anomaly": 0.0038
+            "baseline": 0.2085,
+            "anomaly": 0.0065
           },
           {
             "date": "2024-12-02",
@@ -7539,20 +7554,20 @@
           {
             "date": "2025-11-09",
             "value": 0.1456,
-            "baseline": 0.2074,
-            "anomaly": -0.0618
+            "baseline": 0.205,
+            "anomaly": -0.0594
           },
           {
             "date": "2025-11-17",
             "value": 0.1574,
-            "baseline": 0.2234,
-            "anomaly": -0.066
+            "baseline": 0.2203,
+            "anomaly": -0.0629
           },
           {
             "date": "2025-11-25",
             "value": 0.1574,
-            "baseline": 0.2129,
-            "anomaly": -0.0555
+            "baseline": 0.2101,
+            "anomaly": -0.0527
           },
           {
             "date": "2025-12-03",
@@ -7817,13 +7832,19 @@
             "value": 0.1508,
             "baseline": 0.2039,
             "anomaly": -0.0531
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.1508,
+            "baseline": 0.2177,
+            "anomaly": -0.0669
           }
         ],
         "latest": {
-          "date": "2026-11-09",
+          "date": "2026-11-17",
           "value": 0.1508,
-          "baseline": 0.2039,
-          "anomaly": -0.0531
+          "baseline": 0.2177,
+          "anomaly": -0.0669
         },
         "status": "yellow"
       },
@@ -9511,21 +9532,26 @@
           },
           {
             "doy": 337,
-            "cumulative_mm": 1349.6,
+            "cumulative_mm": 1349.3,
             "baseline_mm": 832.65
+          },
+          {
+            "doy": 338,
+            "cumulative_mm": 1349.3,
+            "baseline_mm": 844.25
           }
         ],
         "latest": {
-          "doy": 337,
-          "cumulative_mm": 1349.6,
-          "baseline_mm": 832.65
+          "doy": 338,
+          "cumulative_mm": 1349.3,
+          "baseline_mm": 844.25
         },
-        "ratio_to_normal": 1.62,
+        "ratio_to_normal": 1.6,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 1413.8,
+        "total_gdd": 1417.2,
         "series": [
           {
             "date": "2026-01-01",
@@ -10873,7 +10899,11 @@
           },
           {
             "date": "2026-12-03",
-            "gdd_cumulative": 1413.8
+            "gdd_cumulative": 1413.6
+          },
+          {
+            "date": "2026-12-04",
+            "gdd_cumulative": 1417.2
           }
         ]
       },
@@ -10932,20 +10962,20 @@
           {
             "date": "2018-11-09",
             "value": 0.3679,
-            "baseline": 0.3091,
-            "anomaly": 0.0588
+            "baseline": 0.3058,
+            "anomaly": 0.0621
           },
           {
             "date": "2018-11-17",
             "value": 0.5188,
-            "baseline": 0.2959,
-            "anomaly": 0.2229
+            "baseline": 0.293,
+            "anomaly": 0.2258
           },
           {
             "date": "2018-11-25",
             "value": 0.336,
-            "baseline": 0.3028,
-            "anomaly": 0.0332
+            "baseline": 0.2995,
+            "anomaly": 0.0365
           },
           {
             "date": "2018-12-03",
@@ -11208,20 +11238,20 @@
           {
             "date": "2019-11-09",
             "value": 0.2504,
-            "baseline": 0.33,
-            "anomaly": -0.0796
+            "baseline": 0.3258,
+            "anomaly": -0.0754
           },
           {
             "date": "2019-11-17",
             "value": 0.2736,
-            "baseline": 0.3152,
-            "anomaly": -0.0416
+            "baseline": 0.3115,
+            "anomaly": -0.0379
           },
           {
             "date": "2019-11-25",
             "value": 0.2736,
-            "baseline": 0.316,
-            "anomaly": -0.0424
+            "baseline": 0.3121,
+            "anomaly": -0.0385
           },
           {
             "date": "2019-12-03",
@@ -11484,20 +11514,20 @@
           {
             "date": "2020-11-08",
             "value": 0.3302,
-            "baseline": 0.3251,
-            "anomaly": 0.0051
+            "baseline": 0.3211,
+            "anomaly": 0.0091
           },
           {
             "date": "2020-11-16",
             "value": 0.2517,
-            "baseline": 0.3136,
-            "anomaly": -0.0619
+            "baseline": 0.3099,
+            "anomaly": -0.0582
           },
           {
             "date": "2020-11-24",
             "value": 0.2517,
-            "baseline": 0.3184,
-            "anomaly": -0.0667
+            "baseline": 0.3144,
+            "anomaly": -0.0627
           },
           {
             "date": "2020-12-02",
@@ -11760,20 +11790,20 @@
           {
             "date": "2021-11-09",
             "value": 0.273,
-            "baseline": 0.3263,
-            "anomaly": -0.0533
+            "baseline": 0.3223,
+            "anomaly": -0.0493
           },
           {
             "date": "2021-11-17",
             "value": 0.273,
-            "baseline": 0.3124,
-            "anomaly": -0.0394
+            "baseline": 0.3088,
+            "anomaly": -0.0358
           },
           {
             "date": "2021-11-25",
             "value": 0.3141,
-            "baseline": 0.3133,
-            "anomaly": 0.0008
+            "baseline": 0.3095,
+            "anomaly": 0.0046
           },
           {
             "date": "2021-12-03",
@@ -12036,20 +12066,20 @@
           {
             "date": "2022-11-09",
             "value": 0.3465,
-            "baseline": 0.3143,
-            "anomaly": 0.0322
+            "baseline": 0.3107,
+            "anomaly": 0.0358
           },
           {
             "date": "2022-11-17",
             "value": 0.2831,
-            "baseline": 0.31,
-            "anomaly": -0.0269
+            "baseline": 0.3065,
+            "anomaly": -0.0234
           },
           {
             "date": "2022-11-25",
             "value": 0.2831,
-            "baseline": 0.3118,
-            "anomaly": -0.0287
+            "baseline": 0.3081,
+            "anomaly": -0.025
           },
           {
             "date": "2022-12-03",
@@ -12312,20 +12342,20 @@
           {
             "date": "2023-11-09",
             "value": 0.2708,
-            "baseline": 0.3189,
-            "anomaly": -0.0481
+            "baseline": 0.3152,
+            "anomaly": -0.0444
           },
           {
             "date": "2023-11-17",
             "value": 0.4863,
-            "baseline": 0.3041,
-            "anomaly": 0.1822
+            "baseline": 0.3008,
+            "anomaly": 0.1855
           },
           {
             "date": "2023-11-25",
             "value": 0.2856,
-            "baseline": 0.3066,
-            "anomaly": -0.021
+            "baseline": 0.3031,
+            "anomaly": -0.0175
           },
           {
             "date": "2023-12-03",
@@ -12588,20 +12618,20 @@
           {
             "date": "2024-11-08",
             "value": 0.4089,
-            "baseline": 0.3166,
-            "anomaly": 0.0923
+            "baseline": 0.313,
+            "anomaly": 0.0959
           },
           {
             "date": "2024-11-16",
             "value": 0.4089,
-            "baseline": 0.2977,
-            "anomaly": 0.1112
+            "baseline": 0.2947,
+            "anomaly": 0.1142
           },
           {
             "date": "2024-11-24",
             "value": 0.3657,
-            "baseline": 0.3045,
-            "anomaly": 0.0612
+            "baseline": 0.3011,
+            "anomaly": 0.0646
           },
           {
             "date": "2024-12-02",
@@ -12864,20 +12894,20 @@
           {
             "date": "2025-11-09",
             "value": 0.2254,
-            "baseline": 0.3327,
-            "anomaly": -0.1073
+            "baseline": 0.3284,
+            "anomaly": -0.103
           },
           {
             "date": "2025-11-17",
             "value": 0.2254,
-            "baseline": 0.3199,
-            "anomaly": -0.0945
+            "baseline": 0.316,
+            "anomaly": -0.0906
           },
           {
             "date": "2025-11-25",
             "value": 0.2433,
-            "baseline": 0.3203,
-            "anomaly": -0.077
+            "baseline": 0.3161,
+            "anomaly": -0.0728
           },
           {
             "date": "2025-12-03",
@@ -13142,15 +13172,21 @@
             "value": 0.1849,
             "baseline": 0.322,
             "anomaly": -0.1371
+          },
+          {
+            "date": "2026-11-17",
+            "value": 0.2296,
+            "baseline": 0.3145,
+            "anomaly": -0.0849
           }
         ],
         "latest": {
-          "date": "2026-11-09",
-          "value": 0.1849,
-          "baseline": 0.322,
-          "anomaly": -0.1371
+          "date": "2026-11-17",
+          "value": 0.2296,
+          "baseline": 0.3145,
+          "anomaly": -0.0849
         },
-        "status": "red"
+        "status": "yellow"
       },
       "rainfall": {
         "series": [
@@ -14836,21 +14872,26 @@
           },
           {
             "doy": 337,
-            "cumulative_mm": 1126.4,
+            "cumulative_mm": 1115.4,
             "baseline_mm": 729.08
+          },
+          {
+            "doy": 338,
+            "cumulative_mm": 1122.1,
+            "baseline_mm": 735.25
           }
         ],
         "latest": {
-          "doy": 337,
-          "cumulative_mm": 1126.4,
-          "baseline_mm": 729.08
+          "doy": 338,
+          "cumulative_mm": 1122.1,
+          "baseline_mm": 735.25
         },
-        "ratio_to_normal": 1.54,
+        "ratio_to_normal": 1.53,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 2407.3,
+        "total_gdd": 2414.6,
         "series": [
           {
             "date": "2026-01-01",
@@ -16182,15 +16223,15 @@
           },
           {
             "date": "2026-11-29",
-            "gdd_cumulative": 2376.9
+            "gdd_cumulative": 2376.8
           },
           {
             "date": "2026-11-30",
-            "gdd_cumulative": 2384.1
+            "gdd_cumulative": 2384.0
           },
           {
             "date": "2026-12-01",
-            "gdd_cumulative": 2391.4
+            "gdd_cumulative": 2391.3
           },
           {
             "date": "2026-12-02",
@@ -16198,7 +16239,11 @@
           },
           {
             "date": "2026-12-03",
-            "gdd_cumulative": 2407.3
+            "gdd_cumulative": 2406.7
+          },
+          {
+            "date": "2026-12-04",
+            "gdd_cumulative": 2414.6
           }
         ]
       },
@@ -16216,7 +16261,7 @@
     }
   },
   "last_run": {
-    "ndvi": "2026-12-03T04:46:10.852634",
-    "weather": "2026-12-03T04:48:12.881626"
+    "ndvi": "2026-12-04T05:51:03.061795",
+    "weather": "2026-12-04T05:52:05.604772"
   }
 }
