@@ -1,11 +1,11 @@
 {
-  "built_utc": "2026-12-03T10:49:27+00:00",
+  "built_utc": "2026-12-04T08:12:11+00:00",
   "built_by": "cloud",
   "price": {
     "asof": "2026-12-03",
-    "close": 18.16,
-    "chg_5d_pct": -0.98,
-    "pct_1y": 83.3,
+    "close": 18.15,
+    "chg_5d_pct": -1.04,
+    "pct_1y": 82.8,
     "spark": [
       14.5,
       14.43,
@@ -96,27 +96,23 @@
       18.68,
       18.3,
       18.12,
-      18.16
+      18.15
     ]
   },
   "brl": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "source": "Yahoo",
-    "usdbrl": 5.5916,
-    "chg_5d_pct": -3.96,
-    "pct_3y": 73.1
+    "usdbrl": 5.6664,
+    "chg_5d_pct": 0.28,
+    "pct_3y": 79.3
   },
   "enso": {
-    "asof": "2026-09-01",
+    "asof": "2026-10-01",
     "state": "El Niño",
     "strength": "svært sterk",
-    "oni": 2.51,
+    "oni": 2.73,
     "trend": "stigende",
     "series": [
-      {
-        "date": "2024-10-01",
-        "oni": -0.19
-      },
       {
         "date": "2024-11-01",
         "oni": -0.29
@@ -208,16 +204,20 @@
       {
         "date": "2026-09-01",
         "oni": 2.51
+      },
+      {
+        "date": "2026-10-01",
+        "oni": 2.73
       }
     ]
   },
   "ndvi": {
-    "asof": "2026-11-09",
-    "weighted_anomaly": -0.0397,
+    "asof": "2026-11-17",
+    "weighted_anomaly": -0.026,
     "per_country": {
-      "brazil_sugar": -0.0715,
-      "india_sugar": -0.0169,
-      "thailand_sugar": 0.0312
+      "brazil_sugar": -0.0416,
+      "india_sugar": -0.022,
+      "thailand_sugar": 0.0232
     },
     "weights": {
       "brazil_sugar": 0.55,
@@ -226,15 +226,15 @@
     }
   },
   "frost": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "window_active": false,
-    "min_temp_14d": 18.4,
-    "coldest_date": "2026-11-27",
+    "min_temp_14d": 16.9,
+    "coldest_date": "2026-12-04",
     "frost_days_30d": 0,
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
@@ -282,13 +282,13 @@
     }
   },
   "pressure": {
-    "brl": -1,
+    "brl": 0,
     "ethanol": -1,
     "unica": 1,
     "india": -1,
     "cot": 0,
     "enso": 1,
-    "ndvi": 1,
+    "ndvi": 0,
     "frost": 0,
     "season": 1
   }
