@@ -1,13 +1,12 @@
 {
-  "built_utc": "2026-12-04T08:12:11+00:00",
+  "built_utc": "2026-12-04T17:32:26+00:00",
   "built_by": "cloud",
   "price": {
-    "asof": "2026-12-03",
-    "close": 18.15,
-    "chg_5d_pct": -1.04,
-    "pct_1y": 82.8,
+    "asof": "2026-12-04",
+    "close": 18.16,
+    "chg_5d_pct": -3.25,
+    "pct_1y": 83.3,
     "spark": [
-      14.5,
       14.43,
       14.66,
       15.01,
@@ -96,15 +95,16 @@
       18.68,
       18.3,
       18.12,
-      18.15
+      18.15,
+      18.16
     ]
   },
   "brl": {
     "asof": "2026-12-04",
     "source": "Yahoo",
-    "usdbrl": 5.6664,
-    "chg_5d_pct": 0.28,
-    "pct_3y": 79.3
+    "usdbrl": 5.6765,
+    "chg_5d_pct": 0.46,
+    "pct_3y": 80.9
   },
   "enso": {
     "asof": "2026-10-01",
@@ -228,7 +228,7 @@
   "frost": {
     "asof": "2026-12-04",
     "window_active": false,
-    "min_temp_14d": 16.9,
+    "min_temp_14d": 17.1,
     "coldest_date": "2026-12-04",
     "frost_days_30d": 0,
     "threshold_c": 3.0
