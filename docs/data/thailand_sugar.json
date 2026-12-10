@@ -226,7 +226,7 @@
       "phase_length": 5
     },
     "today_month": 12,
-    "today_fraction": 0.9382,
+    "today_fraction": 0.9409,
     "phases": [
       {
         "name": "Vekst (regnsesong)",
@@ -4219,19 +4219,29 @@
             "doy": 342,
             "cumulative_mm": 1394.2,
             "baseline_mm": 1646.1
+          },
+          {
+            "doy": 343,
+            "cumulative_mm": 1394.2,
+            "baseline_mm": 1646.2
+          },
+          {
+            "doy": 344,
+            "cumulative_mm": 1394.3,
+            "baseline_mm": 1646.3
           }
         ],
         "latest": {
-          "doy": 342,
-          "cumulative_mm": 1394.2,
-          "baseline_mm": 1646.1
+          "doy": 344,
+          "cumulative_mm": 1394.3,
+          "baseline_mm": 1646.3
         },
         "ratio_to_normal": 0.85,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3285.8,
+        "total_gdd": 3304.1,
         "series": [
           {
             "date": "2026-01-01",
@@ -5583,7 +5593,7 @@
           },
           {
             "date": "2026-12-04",
-            "gdd_cumulative": 3248.4
+            "gdd_cumulative": 3248.5
           },
           {
             "date": "2026-12-05",
@@ -5600,6 +5610,14 @@
           {
             "date": "2026-12-08",
             "gdd_cumulative": 3285.8
+          },
+          {
+            "date": "2026-12-09",
+            "gdd_cumulative": 3294.7
+          },
+          {
+            "date": "2026-12-10",
+            "gdd_cumulative": 3304.1
           }
         ]
       },
@@ -9600,19 +9618,24 @@
             "doy": 343,
             "cumulative_mm": 1089.7,
             "baseline_mm": 1329.25
+          },
+          {
+            "doy": 344,
+            "cumulative_mm": 1093.1,
+            "baseline_mm": 1329.64
           }
         ],
         "latest": {
-          "doy": 343,
-          "cumulative_mm": 1089.7,
-          "baseline_mm": 1329.25
+          "doy": 344,
+          "cumulative_mm": 1093.1,
+          "baseline_mm": 1329.64
         },
         "ratio_to_normal": 0.82,
         "status": "yellow"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3522.0,
+        "total_gdd": 3532.6,
         "series": [
           {
             "date": "2026-01-01",
@@ -10985,6 +11008,10 @@
           {
             "date": "2026-12-09",
             "gdd_cumulative": 3522.0
+          },
+          {
+            "date": "2026-12-10",
+            "gdd_cumulative": 3532.6
           }
         ]
       },
@@ -14985,19 +15012,24 @@
             "doy": 343,
             "cumulative_mm": 1201.2,
             "baseline_mm": 1446.64
+          },
+          {
+            "doy": 344,
+            "cumulative_mm": 1201.2,
+            "baseline_mm": 1446.69
           }
         ],
         "latest": {
-          "doy": 343,
+          "doy": 344,
           "cumulative_mm": 1201.2,
-          "baseline_mm": 1446.64
+          "baseline_mm": 1446.69
         },
         "ratio_to_normal": 0.83,
         "status": "yellow"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3903.5,
+        "total_gdd": 3914.4,
         "series": [
           {
             "date": "2026-01-01",
@@ -16361,15 +16393,19 @@
           },
           {
             "date": "2026-12-07",
-            "gdd_cumulative": 3882.8
+            "gdd_cumulative": 3882.7
           },
           {
             "date": "2026-12-08",
-            "gdd_cumulative": 3893.3
+            "gdd_cumulative": 3893.2
           },
           {
             "date": "2026-12-09",
             "gdd_cumulative": 3903.5
+          },
+          {
+            "date": "2026-12-10",
+            "gdd_cumulative": 3914.4
           }
         ]
       },
@@ -21772,7 +21808,7 @@
     }
   },
   "last_run": {
-    "ndvi": "2026-12-09T18:44:46.431725",
-    "weather": "2026-12-09T18:48:58.011642"
+    "ndvi": "2026-12-10T20:49:29.959788",
+    "weather": "2026-12-10T20:52:38.141496"
   }
 }
