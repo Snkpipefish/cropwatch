@@ -226,7 +226,7 @@
       "phase_length": 5
     },
     "today_month": 12,
-    "today_fraction": 0.9435,
+    "today_fraction": 0.9462,
     "phases": [
       {
         "name": "Vekst (regnsesong)",
@@ -4240,19 +4240,24 @@
             "doy": 345,
             "cumulative_mm": 1396.7,
             "baseline_mm": 1646.35
+          },
+          {
+            "doy": 346,
+            "cumulative_mm": 1398.9,
+            "baseline_mm": 1646.45
           }
         ],
         "latest": {
-          "doy": 345,
-          "cumulative_mm": 1396.7,
-          "baseline_mm": 1646.35
+          "doy": 346,
+          "cumulative_mm": 1398.9,
+          "baseline_mm": 1646.45
         },
         "ratio_to_normal": 0.85,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3313.2,
+        "total_gdd": 3321.6,
         "series": [
           {
             "date": "2026-01-01",
@@ -5616,23 +5621,27 @@
           },
           {
             "date": "2026-12-07",
-            "gdd_cumulative": 3277.0
+            "gdd_cumulative": 3276.9
           },
           {
             "date": "2026-12-08",
-            "gdd_cumulative": 3285.8
+            "gdd_cumulative": 3285.7
           },
           {
             "date": "2026-12-09",
-            "gdd_cumulative": 3294.8
+            "gdd_cumulative": 3294.7
           },
           {
             "date": "2026-12-10",
-            "gdd_cumulative": 3304.1
+            "gdd_cumulative": 3304.0
           },
           {
             "date": "2026-12-11",
-            "gdd_cumulative": 3313.2
+            "gdd_cumulative": 3313.1
+          },
+          {
+            "date": "2026-12-12",
+            "gdd_cumulative": 3321.6
           }
         ]
       },
@@ -9649,19 +9658,24 @@
             "doy": 345,
             "cumulative_mm": 1099.9,
             "baseline_mm": 1329.7
+          },
+          {
+            "doy": 346,
+            "cumulative_mm": 1103.9,
+            "baseline_mm": 1331.49
           }
         ],
         "latest": {
-          "doy": 345,
-          "cumulative_mm": 1099.9,
-          "baseline_mm": 1329.7
+          "doy": 346,
+          "cumulative_mm": 1103.9,
+          "baseline_mm": 1331.49
         },
         "ratio_to_normal": 0.83,
         "status": "yellow"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3542.6,
+        "total_gdd": 3552.5,
         "series": [
           {
             "date": "2026-01-01",
@@ -11025,23 +11039,27 @@
           },
           {
             "date": "2026-12-07",
-            "gdd_cumulative": 3501.3
+            "gdd_cumulative": 3501.4
           },
           {
             "date": "2026-12-08",
-            "gdd_cumulative": 3511.4
+            "gdd_cumulative": 3511.5
           },
           {
             "date": "2026-12-09",
-            "gdd_cumulative": 3522.0
+            "gdd_cumulative": 3522.1
           },
           {
             "date": "2026-12-10",
-            "gdd_cumulative": 3532.6
+            "gdd_cumulative": 3532.7
           },
           {
             "date": "2026-12-11",
-            "gdd_cumulative": 3542.6
+            "gdd_cumulative": 3542.7
+          },
+          {
+            "date": "2026-12-12",
+            "gdd_cumulative": 3552.5
           }
         ]
       },
@@ -15053,19 +15071,29 @@
             "doy": 344,
             "cumulative_mm": 1201.2,
             "baseline_mm": 1446.69
+          },
+          {
+            "doy": 345,
+            "cumulative_mm": 1202.3,
+            "baseline_mm": 1447.05
+          },
+          {
+            "doy": 346,
+            "cumulative_mm": 1204.3,
+            "baseline_mm": 1447.59
           }
         ],
         "latest": {
-          "doy": 344,
-          "cumulative_mm": 1201.2,
-          "baseline_mm": 1446.69
+          "doy": 346,
+          "cumulative_mm": 1204.3,
+          "baseline_mm": 1447.59
         },
         "ratio_to_normal": 0.83,
         "status": "yellow"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3914.4,
+        "total_gdd": 3937.7,
         "series": [
           {
             "date": "2026-01-01",
@@ -16429,19 +16457,27 @@
           },
           {
             "date": "2026-12-07",
-            "gdd_cumulative": 3882.7
+            "gdd_cumulative": 3882.8
           },
           {
             "date": "2026-12-08",
-            "gdd_cumulative": 3893.2
+            "gdd_cumulative": 3893.3
           },
           {
             "date": "2026-12-09",
-            "gdd_cumulative": 3903.5
+            "gdd_cumulative": 3903.6
           },
           {
             "date": "2026-12-10",
-            "gdd_cumulative": 3914.4
+            "gdd_cumulative": 3914.5
+          },
+          {
+            "date": "2026-12-11",
+            "gdd_cumulative": 3926.1
+          },
+          {
+            "date": "2026-12-12",
+            "gdd_cumulative": 3937.7
           }
         ]
       },
@@ -20458,19 +20494,24 @@
             "doy": 345,
             "cumulative_mm": 2038.8,
             "baseline_mm": 1988.15
+          },
+          {
+            "doy": 346,
+            "cumulative_mm": 2039.1,
+            "baseline_mm": 1988.72
           }
         ],
         "latest": {
-          "doy": 345,
-          "cumulative_mm": 2038.8,
-          "baseline_mm": 1988.15
+          "doy": 346,
+          "cumulative_mm": 2039.1,
+          "baseline_mm": 1988.72
         },
         "ratio_to_normal": 1.03,
         "status": "green"
       },
       "gdd": {
         "year": 2026,
-        "total_gdd": 3430.2,
+        "total_gdd": 3440.6,
         "series": [
           {
             "date": "2026-01-01",
@@ -21834,15 +21875,15 @@
           },
           {
             "date": "2026-12-07",
-            "gdd_cumulative": 3394.8
+            "gdd_cumulative": 3394.9
           },
           {
             "date": "2026-12-08",
-            "gdd_cumulative": 3403.7
+            "gdd_cumulative": 3403.8
           },
           {
             "date": "2026-12-09",
-            "gdd_cumulative": 3411.8
+            "gdd_cumulative": 3411.9
           },
           {
             "date": "2026-12-10",
@@ -21851,6 +21892,10 @@
           {
             "date": "2026-12-11",
             "gdd_cumulative": 3430.2
+          },
+          {
+            "date": "2026-12-12",
+            "gdd_cumulative": 3440.6
           }
         ]
       },
@@ -21861,14 +21906,14 @@
         "status": "green"
       },
       "drought_stress": {
-        "longest_dry_streak": 21,
+        "longest_dry_streak": 22,
         "window_days": 30,
         "status": "red"
       }
     }
   },
   "last_run": {
-    "ndvi": "2026-12-11T22:00:05.328045",
-    "weather": "2026-12-11T22:02:42.906942"
+    "ndvi": "2026-12-12T20:49:27.472740",
+    "weather": "2026-12-12T20:51:03.734571"
   }
 }
