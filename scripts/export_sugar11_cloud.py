@@ -23,14 +23,12 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-import httpx
-
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from export_sugar11 import (  # noqa: E402
-    DOCS, enso, frost, ndvi, percentile_of_last, pressures, season,
+    DOCS, enso, frost, ndvi, percentile_of_last, pressures, season, yahoo_closes,
 )
 
 SUGAR11_JSON = DOCS / "data" / "sugar11.json"
@@ -39,24 +37,8 @@ SUGAR11_JSON = DOCS / "data" / "sugar11.json"
 CARRY_SECTIONS = ("ethanol", "unica", "india", "cot", "bedrock")
 
 
-def _yahoo_closes(symbol: str, range_: str) -> list[tuple[str, float]]:
-    """Daglige sluttkurser [(dato, kurs), ...] fra Yahoo Finance (nøkkelfritt).
-    Siste punkt er dagens kurs så langt hvis markedet er åpent."""
-    r = httpx.get(
-        f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
-        params={"range": range_, "interval": "1d"},
-        headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
-    r.raise_for_status()
-    res = r.json()["chart"]["result"][0]
-    closes = res["indicators"]["quote"][0]["close"]
-    return [
-        (datetime.fromtimestamp(t, timezone.utc).date().isoformat(), c)
-        for t, c in zip(res["timestamp"], closes) if c is not None
-    ]
-
-
 def price():
-    rows = _yahoo_closes("SB=F", "1y")
+    rows = yahoo_closes("SB=F", "1y")
     closes = [v for _, v in rows]
     last = closes[-1]
     chg5 = round(100 * (last / closes[-6] - 1), 2) if len(closes) > 6 else None
@@ -70,7 +52,7 @@ def price():
 
 
 def brl():
-    rows = _yahoo_closes("BRL=X", "3y")
+    rows = yahoo_closes("BRL=X", "3y")
     vals = [v for _, v in rows]
     last = vals[-1]
     chg5 = round(100 * (last / vals[-6] - 1), 2) if len(vals) > 6 else None

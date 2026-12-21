@@ -93,27 +93,51 @@ def price():
     }
 
 
+def yahoo_closes(symbol: str, range_: str) -> list[tuple[str, float]]:
+    """Daglige sluttkurser [(dato, kurs), ...] fra Yahoo Finance (nøkkelfritt).
+    Siste punkt er dagens kurs så langt hvis markedet er åpent."""
+    import httpx
+    r = httpx.get(
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+        params={"range": range_, "interval": "1d"},
+        headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    r.raise_for_status()
+    res = r.json()["chart"]["result"][0]
+    closes = res["indicators"]["quote"][0]["close"]
+    return [
+        (datetime.fromtimestamp(t, timezone.utc).date().isoformat(), c)
+        for t, c in zip(res["timestamp"], closes) if c is not None
+    ]
+
+
 def brl():
-    # Hent ferskt fra FRED (DEXBZUS). Faller tilbake til bedrocks kopi hvis
-    # FRED er nede eller nøkkelen mangler.
-    source = "FRED"
+    # Dagens kurs fra Yahoo (samme kilde som sky-jobben, så panelet ikke
+    # hopper mellom fersk og ukegammel kurs). FRED (DEXBZUS) henger ~1 uke
+    # etter og er første reserve; bedrocks kopi er siste reserve.
+    source = "Yahoo"
     try:
-        rows = fred_mod.fetch_series("DEXBZUS", start="2022-01-01")
+        rows = yahoo_closes("BRL=X", "3y")
         last_date, vals = rows[-1][0], [v for _, v in rows]
     except Exception as e:  # noqa: BLE001
-        print(f"  FRED utilgjengelig ({e}) – bruker bedrock-kopi for BRL.")
-        source = "bedrock"
-        with bcon() as c:
-            rows = c.execute(
-                "SELECT date, value FROM fundamentals WHERE series_id='DEXBZUS' "
-                "AND value IS NOT NULL ORDER BY date").fetchall()
-        last_date, vals = rows[-1][0], [r[1] for r in rows]
+        print(f"  Yahoo utilgjengelig ({type(e).__name__}) – bruker FRED for BRL.")
+        source = "FRED"
+        try:
+            rows = fred_mod.fetch_series("DEXBZUS", start="2022-01-01")
+            last_date, vals = rows[-1][0], [v for _, v in rows]
+        except Exception as e2:  # noqa: BLE001
+            print(f"  FRED utilgjengelig ({e2}) – bruker bedrock-kopi for BRL.")
+            source = "bedrock"
+            with bcon() as c:
+                rows = c.execute(
+                    "SELECT date, value FROM fundamentals WHERE series_id='DEXBZUS' "
+                    "AND value IS NOT NULL ORDER BY date").fetchall()
+            last_date, vals = rows[-1][0], [r[1] for r in rows]
 
     last = vals[-1]
     chg5 = round(100 * (last / vals[-6] - 1), 2) if len(vals) > 6 else None
     return {
         "asof": last_date,
-        "source": source,           # FRED (ferskt) eller bedrock (reserve)
+        "source": source,           # Yahoo (dagens), FRED eller bedrock (reserver)
         "usdbrl": round(last, 4),
         "chg_5d_pct": chg5,          # + = svakere real
         "pct_3y": percentile_of_last(vals[-756:]),
