@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-20T20:22:04+00:00",
+  "built_utc": "2026-12-21T00:01:19+00:00",
   "built_by": "cloud",
   "price": {
     "asof": "2026-12-18",
@@ -228,13 +228,13 @@
   "frost": {
     "asof": "2026-12-20",
     "window_active": false,
-    "min_temp_14d": 18.8,
-    "coldest_date": "2026-12-06",
+    "min_temp_14d": 19.1,
+    "coldest_date": "2026-12-08",
     "frost_days_30d": 0,
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-20",
+    "asof": "2026-12-21",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
