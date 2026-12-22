@@ -226,7 +226,7 @@
       "phase_length": 5
     },
     "today_month": 12,
-    "today_fraction": 0.9704,
+    "today_fraction": 0.9731,
     "phases": [
       {
         "name": "Vekst (regnsesong)",
@@ -22243,7 +22243,7 @@
     }
   },
   "last_run": {
-    "ndvi": "2026-12-21T12:49:20.911542",
-    "weather": "2026-12-21T12:53:59.280549"
+    "ndvi": "2026-12-22T12:31:49.566389",
+    "weather": "2026-12-22T13:00:30.474655"
   }
 }
