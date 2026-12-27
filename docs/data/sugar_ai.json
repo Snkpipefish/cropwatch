@@ -1,0 +1,38 @@
+{
+ "made_utc": "2026-12-27T12:10:34+00:00",
+ "model": "claude-sonnet-5-6",
+ "read": 71,
+ "side": "wait",
+ "confidence": "høy",
+ "reason": "Overskriftene viser ikke noe nytt og konkret som endrer tilbud eller etterspørsel i verdensmarkedet nok til å handle.",
+ "news": [
+  {
+   "text": "Rolig julehandel; ventet underskudd i verden støtter prisen",
+   "effect": 0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTFOOUs5X0hMeUxFSjBtd24wcEVzMnJaXzl0ZFhDMEVIbmpvd2NnS0g3WEx5R181UVhyWkhfSHRSN2Vub2FVMTR4d21STGlSV09ZTHA3SnlvVG9FcWFuam1qanNCMjZoZ0N1TWlZNnpSTTNQTUpjMHhQTXdSUnZwYTV0RFMwVG8wdmNWN0VxOWlVbEE2SXBmcnBrVHFockF5TDFmbWVhSElnSlZtVzhRMGJ3?oc=5",
+   "source": "ChiniMandi",
+   "date": "2026-12-25"
+  },
+  {
+   "text": "India bruker mindre sukkerrør til etanol, altså mer til sukker",
+   "effect": -1,
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlBORTBqYkdwTk11eXhzMUdqc1dNSHhzNmYtZmpfSmxLZUgxaDFfQU16V0ZzUGp3cTVGSFI5LWhlMktjeXRyUlItQzBVWlpEdUVJNkllNFcxazB2T2xRb0RLVUF1cmdDX1JfWjU1UUJjbFBFamhkUnJvQjlNNTFkV2dOVHJqSWZtMnNScmlpTWM5Zzl4VUFVXzYzYnIyRWNXUXprYnJPNzN6QXdo?oc=5",
+   "source": "ChiniMandi",
+   "date": "2026-12-26"
+  },
+  {
+   "text": "Sukkerprisen i India faller etter strammere statlig kontroll",
+   "effect": 0,
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSV9RQXlMN3JHX1ZxTHJEMXRNVDVfNmZtdm16THhWMFNHZmdCY0lVWFlvQ2cwRGE1V0N4aTdZRHZFVUhRMWlTa0RySjk5SVVVZVNfTk9jLTlad0drb25heWdIcS1kTjhyWlMyVEwtOGNLQ0oyLVAwUjZMUXVpbHpWYlN1Y0lLNEZsTHNjZGtDeVV6OUpxakZ0WjV4dWNjc2puYi00MlNkWXAzNDFjcm1qUXZB?oc=5",
+   "source": "DD News",
+   "date": "2026-12-26"
+  },
+  {
+   "text": "Brasils sukkerrørhøst ventes å nå 694 millioner tonn",
+   "effect": 0,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQ3bVVvaUdMN0hZQm9ocVFaWXVxbkREQ3g2QTZzbWJ6bE40MFZuMG5iX2hFWlE4UUctc3FWODFRdG1LZ2Fyb3NMX2I4VXZuTFZhU21MMkp4b3ZwSkpLVVBiME82QTFfTjZXOGg3SnR2V0hzNU1GaXlhczlXYzRSV214akdUYldJRmdCckY0OWszaDZ5Sy04?oc=5",
+   "source": "MINUTO MT",
+   "date": "2026-12-26"
+  }
+ ]
+}

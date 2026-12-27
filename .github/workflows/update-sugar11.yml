@@ -36,7 +36,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Kun dashbord-JSON-en committes; vær-data hentet underveis er
           # ferskvare og hentes uansett på nytt neste kjøring.
-          git add docs/data/sugar11.json
+          git add docs/data/sugar11.json docs/data/sugar_signals.json
           if git diff --staged --quiet; then
             echo "Ingen endringer å committe."
           else

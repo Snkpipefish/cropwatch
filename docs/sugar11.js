@@ -26,9 +26,55 @@ async function init() {
     return;
   }
   $("meta").textContent = "bygget " + (d.built_utc || "").replace("T", " ").slice(0, 16);
+  renderSignal(d.signal);
   renderPrice(d.price);
   renderPressure(d.pressure || {});
   renderDrivers(d);
+}
+
+// ---- signal -------------------------------------------------------------------
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const no = (n, d = 2) => n == null ? "–" : Number(n).toFixed(d).replace(".", ",");
+const pst = (n, d = 1) => n == null ? "–" : `${n > 0 ? "+" : n < 0 ? "−" : ""}${no(Math.abs(n), d)} %`;
+
+function renderSignal(s) {
+  const el = $("signalPanel");
+  if (!s || s.error) { el.innerHTML = `<div class="err">Signal utilgjengelig</div>`; return; }
+  const ai = s.ai, A = s.active, k = s.skilling ? s.skilling.factor : 1;
+  const old = !ai || Date.now() - new Date(ai.made_utc) > 3 * 864e5;
+  const side = A ? A.side : old ? null : ai.confidence === "høy" ? ai.side : "wait";
+  const word = { buy: "KJØP", sell: "SELG", wait: "VENT" }[side] || "IKKE VURDERT";
+  const col = { buy: GREEN, sell: RED, wait: AMBER }[side] || MUTED;
+  el.style.setProperty("--c", col);
+  const lean = !A && !old && ai.side !== "wait" && ai.confidence !== "høy"
+    ? `Heller mot ${ai.side === "buy" ? "kjøp" : "salg"}` : "";
+  const R = s.record;
+  const wind = { medvind: "med signalet", motvind: "mot signalet", "nøytral": "nøytrale" };
+  const open = A ? `
+      <div class="kv"><span class="h">Inngang</span><b>${A.entry ? no(A.entry * k) : "neste åpning"}</b><span></span>
+      <span class="h">Stopp nå</span><b>${no(A.stop * k)}</b><span></span>
+      <span class="h">Resultat</span><b style="color:${A.result_pct >= 0 ? GREEN : RED}">${pst(A.result_pct)}</b><span></span>
+      <span class="h">Drivere</span><b>${wind[A.wind]}</b><span></span></div>` : "";
+  el.innerHTML = `
+    <div><div class="label">Signal</div>
+      <div class="call" style="color:${col}">${word}</div>
+      <span class="tag">Under utprøving</span>
+      ${lean ? `<div class="sub" style="margin-top:8px">${lean}</div>` : ""}
+      <div class="why">${esc(A ? A.reason : old ? "" : ai.reason)}</div>${open}
+      <div class="sub">${R.closed ? `${R.wins} av ${R.closed} i pluss · ${pst(R.sum_pct)} samlet` : "Ingen avsluttede signaler ennå"}</div></div>
+    <div><div class="label">Nivåer ${s.skilling ? "hos Skilling" : "(børs)"}</div>
+      <div class="big">${no(s.close * k)}</div>
+      ${gauge(s.pos, `bunn ${no(s.low20 * k)}`, "20 dager", `topp ${no(s.high20 * k)}`, "#334155", "#334155")}
+      <div class="kv"><span></span><span class="h">Kjøp</span><span class="h">Salg</span>
+        <span class="h">Stopp</span><b>${no(s.close * k * (1 - s.stop_pct / 100))}</b><b>${no(s.close * k * (1 + s.stop_pct / 100))}</b>
+        <span class="h">Kostnad 2 uker</span><b>${no(s.cost_14d_pct.buy, 1)} %</b><b>${no(s.cost_14d_pct.sell, 1)} %</b></div>
+      ${s.roll ? `<div class="sub" style="color:${AMBER};margin-top:8px">Kontraktsbytte nå</div>` : ""}</div>
+    <div><div class="label">Viktige nyheter</div>
+      ${old || !ai.news.length ? `<div class="sub" style="margin-top:12px">${old ? "Ikke lest ennå" : `Ingen viktige · ${ai.read} lest`}</div>`
+      : `<ul class="news">${ai.news.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">
+        <span style="color:${dirColor(n.effect)}">${n.effect > 0 ? "▲" : n.effect < 0 ? "▼" : "—"}</span> ${esc(n.text)}</a>
+        <small>${esc(n.source)} · ${esc(n.date)}</small></li>`).join("")}</ul>`}</div>
+    ${freshness(s.asof)}`;
 }
 
 // ---- ferskhet ---------------------------------------------------------------

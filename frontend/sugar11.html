@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sukker no. 11 – drivere</title>
+  <title>Sukker no. 11 – signal og drivere</title>
   <style>
     :root {
       --bg:#0a0f1c; --panel:#121c30; --panel2:#0e1626; --border:#243049;
@@ -47,6 +47,19 @@
     .pill.up { color:#04110a; background:var(--green); border-color:var(--green); }
     .pill.down { color:#160404; background:var(--red); border-color:var(--red); }
 
+    /* Signal */
+    .sig { display:grid; grid-template-columns:1fr 1.3fr 1.2fr; gap:26px; margin-bottom:16px; }
+    @media (max-width:860px){ .sig{ grid-template-columns:1fr; gap:18px; } }
+    .sig .call { font-size:3rem; font-weight:800; line-height:1; margin:8px 0; }
+    .sig .tag { display:inline-block; font-size:.68rem; font-weight:700; padding:3px 10px; border-radius:999px;
+      border:1px solid var(--amber); color:var(--amber); }
+    .sig .why { font-size:.9rem; margin:10px 0; line-height:1.45; }
+    .kv { display:grid; grid-template-columns:auto 1fr 1fr; gap:6px 14px; font-size:.84rem; margin-top:12px; }
+    .kv .h { color:var(--muted); font-size:.72rem; } .kv b { font-variant-numeric:tabular-nums; }
+    .news { list-style:none; margin:10px 0 0; padding:0; display:grid; gap:10px; font-size:.84rem; line-height:1.35; }
+    .news a { color:var(--text); text-decoration:none; } .news a:hover { text-decoration:underline; }
+    .news small { color:var(--muted); display:block; }
+
     /* Driver-rutenett */
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; }
     .drv .name { font-size:.95rem; font-weight:700; margin:2px 0 10px; color:#fff; display:flex; align-items:center; gap:8px; }
@@ -71,11 +84,12 @@
 </head>
 <body>
   <div class="topbar">
-    <div class="logo"><span class="dot"></span> SUKKER NO. 11 — DRIVERE</div>
+    <div class="logo"><span class="dot"></span> SUKKER NO. 11</div>
     <a href="index.html">← avlinger</a>
     <div class="meta" id="meta"></div>
   </div>
   <main>
+    <div class="panel sig" id="signalPanel"></div>
     <div class="hero">
       <div class="panel" id="pricePanel"></div>
       <div class="panel" id="pressPanel"></div>

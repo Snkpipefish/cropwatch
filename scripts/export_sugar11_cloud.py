@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import sugar_signal  # noqa: E402
 from export_sugar11 import (  # noqa: E402
     DOCS, enso, frost, ndvi, percentile_of_last, pressures, season, yahoo_closes,
 )
@@ -95,6 +96,12 @@ def main() -> None:
         print(f"  {name}: beholdt fra forrige bygg ({out[name].get('asof')})")
 
     out["pressure"] = pressures(out)
+    try:
+        out["signal"] = sugar_signal.build(out["pressure"], DOCS / "data", prev.get("signal"))
+        print(f"  signal: ferskt ({out['signal']['asof']})")
+    except Exception as e:  # noqa: BLE001
+        out["signal"] = prev.get("signal", {"error": str(e)[:160]})
+        print(f"  signal: feilet ({e}) – beholder forrige")
 
     SUGAR11_JSON.parent.mkdir(parents=True, exist_ok=True)
     SUGAR11_JSON.write_text(

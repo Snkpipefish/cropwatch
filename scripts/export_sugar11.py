@@ -26,7 +26,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
+import sugar_signal                                 # noqa: E402
 from app.config_loader import get_region            # noqa: E402
 from app.connectors import enso as enso_mod         # noqa: E402
 from app.connectors import fred as fred_mod         # noqa: E402
@@ -363,8 +365,10 @@ def pressures(s: dict) -> dict:
         return isinstance(s.get(k), dict) and "error" not in s[k]
 
     if has("brl") and s["brl"].get("chg_5d_pct") is not None:
-        c = s["brl"]["chg_5d_pct"]   # + = svakere real → bull per bedrock-modellen
-        p["brl"] = 1 if c > 1.0 else -1 if c < -1.0 else 0
+        # + = svakere real. Svak real gjør brasiliansk eksport mer lønnsom → mer sukker ut → prisen ned.
+        # (Snudd 2026-12-27. Bedrock-modellen regner motsatt.)
+        c = s["brl"]["chg_5d_pct"]
+        p["brl"] = -1 if c > 1.0 else 1 if c < -1.0 else 0
     if has("ethanol") and s["ethanol"].get("ratio_pct_3y") is not None:
         r = s["ethanol"]["ratio_pct_3y"]  # lav ratio = etanol frister = bull
         p["ethanol"] = 1 if r <= 25 else -1 if r >= 75 else 0
@@ -423,6 +427,13 @@ def main() -> None:
     out["pressure"] = pressures(out)
 
     (DOCS / "data").mkdir(parents=True, exist_ok=True)
+    forrige = DOCS / "data" / "sugar11.json"
+    prev = json.loads(forrige.read_text(encoding="utf-8")) if forrige.exists() else {}
+    if "--ai" in sys.argv:       # av som standard: bruker Claude-abonnementet på PC-en
+        import sugar_ai
+        section(lambda: sugar_ai.run(out, DOCS / "data"))  # svikter den, gjelder forrige vurdering
+    out["signal"] = section(lambda: sugar_signal.build(out["pressure"], DOCS / "data", prev.get("signal")))
+
     (DOCS / "data" / "sugar11.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Skrev docs/data/sugar11.json")
