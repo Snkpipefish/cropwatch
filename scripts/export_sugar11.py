@@ -49,6 +49,15 @@ COUNTRY_WEIGHTS = {"brazil_sugar": 0.55, "india_sugar": 0.30, "thailand_sugar": 
 # Bedrock sin sesong-mapping for sukker (sugar.yaml monthly_scores, jan→des).
 SEASON_SCORES = [1.0, 1.0, 0.9, 0.7, 0.6, 0.7, 0.8, 0.9, 1.0, 0.9, 0.8, 0.9]
 
+# Hvor gamle tall kan være før de regnes som utdatert. Alderen måles fra datoen
+# tallene GJELDER, ikke når de ble hentet. Dashbordet teller ikke utdaterte
+# drivere med i samlet press – de vises for seg som «venter på nye tall».
+MAX_AGE_DAYS = {
+    "price": 6, "brl": 6, "bedrock": 6, "frost": 6, "season": 6,
+    "cot": 16, "ndvi": 35, "ethanol": 45, "unica": 45,
+    "enso": 110, "india": 120,
+}
+
 FROST_THRESHOLD_C = 3.0
 FROST_MONTHS = {6, 7, 8}  # frost-vinduet i Brasil Centro-Sul
 
@@ -78,12 +87,23 @@ def section(fn):
 # ---------------- bedrock-seksjoner -----------------------------------------
 
 def price():
+    # Yahoo først (samme kilde som sky-jobben): bedrocks prishistorikk har hull
+    # etter perioder der PC-en var av. Bedrock er reserve.
+    try:
+        return price_section(yahoo_closes("SB=F", "1y"))
+    except Exception as e:  # noqa: BLE001
+        print(f"  Yahoo utilgjengelig ({type(e).__name__}) – bruker bedrock for pris.")
     with bcon() as c:
         rows = c.execute(
             "SELECT ts, close FROM prices WHERE instrument='Sugar' AND tf='D1' "
             "ORDER BY ts").fetchall()
+    return price_section([(r[0][:10], r[1]) for r in rows])
+
+
+def price_section(rows: list[tuple[str, float]]) -> dict:
+    """Pris-panelet fra [(dato, sluttkurs), ...] – delt med sky-jobben."""
     closes = [r[1] for r in rows]
-    last_ts, last = rows[-1][0][:10], closes[-1]
+    last_ts, last = rows[-1][0], closes[-1]
     yr = closes[-252:]
     chg5 = round(100 * (last / closes[-6] - 1), 2) if len(closes) > 6 else None
     return {
@@ -91,7 +111,7 @@ def price():
         "close": round(last, 2),
         "chg_5d_pct": chg5,
         "pct_1y": percentile_of_last(yr),
-        "spark": [round(v, 2) for v in closes[-90:]],
+        "series": [[d, round(v, 2)] for d, v in rows[-252:]],
     }
 
 
@@ -198,8 +218,11 @@ def unica():
         row = c.execute(
             "SELECT * FROM unica_reports ORDER BY report_date DESC LIMIT 1").fetchone()
     d = dict(zip(cols, row))
+    # report_date er bare dagen rapporten ble hentet. position_date
+    # (dd/mm/åååå) er datoen tallene gjelder – den kan ligge måneder bak.
+    asof = datetime.strptime(d["position_date"], "%d/%m/%Y").date().isoformat()
     return {
-        "asof": d["report_date"],
+        "asof": asof,
         "period": d.get("period"),
         "crop_year": d.get("crop_year"),
         "mix_sugar_pct": d.get("mix_sugar_pct"),
@@ -412,6 +435,7 @@ def main() -> None:
 
     out = {
         "built_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "max_age_days": MAX_AGE_DAYS,
         "price": section(price),
         "brl": section(brl),
         "ethanol": section(ethanol),
@@ -438,7 +462,7 @@ def main() -> None:
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Skrev docs/data/sugar11.json")
 
-    for name in ("sugar11.html", "sugar11.js"):
+    for name in ("index.html", "app.js", "sugar11.html"):
         if (FRONTEND / name).exists():
             shutil.copy2(FRONTEND / name, DOCS / name)
             print(f"Kopierte {name}")

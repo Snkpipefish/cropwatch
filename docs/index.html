@@ -2,140 +2,186 @@
 <html lang="no">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CropWatch</title>
-
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sukkerprisen nå</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" />
   <style>
     :root {
-      --bg:#0a0f1c; --panel:#121c30; --panel2:#0e1626; --border:#243049;
-      --text:#e6edf7; --muted:#8b9bb4;
-      --green:#22c55e; --yellow:#eab308; --red:#ef4444;
-      --blue:#38bdf8; --cyan:#22d3ee; --amber:#f59e0b;
+      color-scheme: light dark;
+      --bg: light-dark(#ffffff, #111a16);
+      --soft: light-dark(#eef3ea, #18241e);
+      --ink: light-dark(#14231c, #eaf1ea);
+      --mute: light-dark(#56665d, #9db0a4);
+      --line: light-dark(#d5dfd2, #2c3b33);
+      --hero: light-dark(#0e4a36, #0b3527);
+      --sun: #ffd84d;
+      --up: light-dark(#c2500b, #f58a45);
+      --down: light-dark(#1f6fc9, #62a8f5);
+      --good: light-dark(#1f8a3b, #41b85e);
+      --warn: light-dark(#d99100, #efb02e);
+      --bad: light-dark(#cf3435, #ee6a68);
+      --harvest: light-dark(#f0b429, #d99b1c);
+      --grow: light-dark(#8cc49a, #2f7a50);
     }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; color:var(--text);
-      background:radial-gradient(1200px 600px at 70% -10%, #16223c 0%, var(--bg) 55%);
-      font-family: ui-sans-serif, system-ui, sans-serif; }
-    .topbar { display:flex; align-items:center; gap:20px; flex-wrap:wrap;
-      padding:14px 22px; border-bottom:1px solid var(--border);
-      background:rgba(10,15,28,.7); backdrop-filter:blur(6px); position:sticky; top:0; z-index:500; }
-    .logo { font-weight:800; letter-spacing:.06em; font-size:1.05rem; display:flex; align-items:center; gap:9px; }
-    .logo .dot { width:11px; height:11px; border-radius:50%; background:var(--green);
-                 box-shadow:0 0 12px var(--green); }
-    select { background:var(--panel); color:var(--text); border:1px solid var(--border);
-      border-radius:9px; padding:8px 12px; font-size:.9rem; outline:none; }
-    select:focus { border-color:var(--blue); }
-    .meta { margin-left:auto; text-align:right; font-size:.72rem; color:var(--muted); line-height:1.5; }
-    main { padding:22px; max-width:1280px; margin:0 auto; }
+    * { box-sizing: border-box; min-width: 0; }
+    body { margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+      font: 16px/1.5 "Familjen Grotesk", ui-sans-serif, system-ui, sans-serif; }
+    h1, h2, h3, p { margin: 0; }
+    h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.1; font-weight: 600; letter-spacing: -.01em; }
+    h3 { font-size: 20px; font-weight: 600; line-height: 1.2; }
+    svg { display: block; width: 100%; overflow: visible; }
+    svg text { font: 13px "Familjen Grotesk", system-ui, sans-serif; fill: currentColor; }
+    .band { padding: clamp(32px, 5vw, 64px) max(5vw, 16px); }
+    .in { max-width: 1180px; margin: 0 auto; }
+    .soft { background: var(--soft); }
+    .mute { color: var(--mute); }
+    .num { font-variant-numeric: tabular-nums; }
 
-    .hero { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:20px; }
-    @media (max-width:820px){ .hero{ grid-template-columns:1fr; } }
-    .tile { position:relative; background:linear-gradient(180deg,var(--panel),var(--panel2));
-      border:1px solid var(--border); border-radius:16px; padding:18px 20px; overflow:hidden; }
-    .tile::before { content:""; position:absolute; inset:0 0 auto 0; height:3px;
-      background:var(--c,var(--muted)); box-shadow:0 0 16px var(--c,var(--muted)); }
-    .tile .label { font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
-    .tile .bigword { font-size:1.9rem; font-weight:800; margin:8px 0 4px; line-height:1.05; color:var(--c,#fff); }
+    /* Pris */
+    .hero { background: var(--hero); color: #fff; padding-block: clamp(24px, 3vw, 40px); }
+    .hero .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 40px; }
+    .hero h1 { font-size: 20px; font-weight: 500; }
+    .price { font-size: clamp(72px, 12vw, 132px); line-height: .95; font-weight: 600; letter-spacing: -.04em; margin: 6px 0 8px; }
+    .price small { font-size: 18px; font-weight: 400; letter-spacing: 0; margin-left: 10px; color: #cfe0d5; }
+    .facts { display: flex; flex-wrap: wrap; gap: 12px 36px; margin: 0; }
+    .facts dt { font-size: 14px; color: #cfe0d5; }
+    .facts dd { margin: 0; font-size: 21px; font-weight: 600; line-height: 1.25; }
+    .facts dd small { display: block; font-size: 14px; font-weight: 400; color: #cfe0d5; }
+    #priceChart { height: clamp(200px, 27vw, 300px); margin-top: 24px; color: #cfe0d5; touch-action: pan-y; }
 
-    /* Måler: hvor ligger vi mot normalt */
-    .gauge { position:relative; height:14px; border-radius:8px; margin:6px 0 8px;
-      background:linear-gradient(90deg,var(--gl),var(--gm) 50%,var(--gr)); }
-    .gauge .tick { position:absolute; left:50%; top:-4px; bottom:-4px; width:2px;
-      background:rgba(255,255,255,.45); transform:translateX(-50%); }
-    .gauge .marker { position:absolute; top:50%; width:18px; height:18px; border-radius:50%;
-      background:#fff; box-shadow:0 0 12px #fff,0 0 4px #000; transform:translate(-50%,-50%); border:2px solid #0a0f1c; }
-    .ends { display:flex; justify-content:space-between; font-size:.66rem; color:var(--muted); }
-    .ends span:nth-child(2){ opacity:.8; }
+    /* Drivere */
+    .score { display: flex; gap: 4px; margin: 20px 0 8px; }
+    .score i { flex: 1; height: 14px; background: var(--line); }
+    .score i.up { background: var(--up); } .score i.down { background: var(--down); }
+    .score i:first-child { border-radius: 7px 0 0 7px; } .score i:last-child { border-radius: 0 7px 7px 0; }
+    .rows { margin-top: 24px; }
+    .row { display: grid; align-items: center; gap: 4px 28px; padding: 16px 0; border-top: 1px solid var(--line);
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.5fr) 132px; }
+    .row b { font-size: 20px; font-weight: 600; line-height: 1.2; display: block; }
+    .row .mute { font-size: 14px; }
+    .pull { font-weight: 600; text-align: right; }
+    .pull small { display: block; font-weight: 400; font-size: 14px; color: var(--mute); }
+    .pull.up { color: var(--up); } .pull.down { color: var(--down); } .pull.flat { color: var(--mute); }
+    .scale { position: relative; height: 6px; border-radius: 3px; background: var(--line); margin: 8px 0; }
+    .scale::before { content: ""; position: absolute; left: 50%; top: -4px; height: 14px; width: 2px; margin-left: -1px; background: var(--mute); }
+    .scale i { position: absolute; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%;
+      background: var(--c, var(--ink)); box-shadow: 0 0 0 3px var(--bg); }
+    .soft .scale i { box-shadow: 0 0 0 3px var(--soft); }
+    .ends { display: flex; justify-content: space-between; font-size: 13px; color: var(--mute); }
+    .old { margin-top: 28px; padding: 18px 20px; border-radius: 12px; background: var(--soft); }
+    .old ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 32px; color: var(--mute); }
 
-    /* Syklus-flis: fasestolpe gjennom året */
-    .phasebar { position:relative; display:flex; height:16px; border-radius:6px; overflow:hidden;
-      border:1px solid var(--border); margin:8px 0 6px; }
-    .phasebar .seg { flex:1; }
-    .phasebar .now { position:absolute; top:-4px; bottom:-4px; width:3px; background:#fff; box-shadow:0 0 10px #fff; }
+    /* Signal */
+    .sig { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px clamp(28px, 4vw, 56px); }
+    .call { font-size: clamp(48px, 6vw, 68px); font-weight: 600; line-height: 1; letter-spacing: -.02em; margin: 4px 0 10px; }
+    .trial { display: inline-block; font-size: 14px; padding: 2px 12px; border: 1px solid var(--mute); border-radius: 99px; color: var(--mute); }
+    .sig p { margin: 14px 0; }
+    .kv { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; }
+    .kv th { text-align: left; font-weight: 400; color: var(--mute); padding: 5px 0; }
+    .kv td { text-align: right; font-weight: 600; padding: 5px 0 5px 10px; white-space: nowrap; }
+    .kv tr + tr > * { border-top: 1px solid var(--line); }
+    .level { font-size: 34px; font-weight: 600; line-height: 1.2; }
+    .news { list-style: none; margin: 10px 0 0; padding: 0; }
+    .news li { display: grid; grid-template-columns: 20px minmax(0, 1fr); padding: 10px 0; border-top: 1px solid var(--line); line-height: 1.35; }
+    .news li:first-child { border-top: 0; }
+    .news a { color: inherit; text-decoration: none; } .news a:hover { text-decoration: underline; }
+    .news small { display: block; font-size: 14px; color: var(--mute); }
 
-    .panel { background:linear-gradient(180deg,var(--panel),var(--panel2));
-      border:1px solid var(--border); border-radius:16px; padding:18px; }
-    .panel .ptitle { font-size:.95rem; font-weight:700; margin-bottom:14px; color:#fff; }
-    .grid2 { display:grid; grid-template-columns:1.3fr 1fr; gap:18px; margin-bottom:18px; }
-    .grid2b { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:18px; }
-    @media (max-width:900px){ .grid2,.grid2b{ grid-template-columns:1fr; } }
-    canvas { max-height:280px; }
+    /* Klima og sesong */
+    .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 72px); }
+    #ensoChart { height: 240px; margin-top: 20px; color: var(--mute); }
+    .cal { margin-top: 24px; display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; align-items: center; }
+    .months { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; }
+    .months i { height: 34px; background: var(--grow); } .months i.h { background: var(--harvest); }
+    .months span { font-size: 13px; text-align: center; color: var(--mute); }
+    .now { position: absolute; top: -5px; bottom: -5px; width: 3px; margin-left: -1px; background: var(--ink); }
+    .key { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; color: var(--mute); }
+    .key i { display: inline-block; width: 12px; height: 12px; margin-right: 7px; vertical-align: -1px; background: var(--k); }
+    .key i.line { width: 3px; }
 
-    .cyclewrap { margin-bottom:20px; }
-    .cycle { position:relative; display:flex; height:44px; border-radius:10px; overflow:hidden; border:1px solid var(--border); }
-    .cycle .mon { flex:1; display:flex; align-items:center; justify-content:center; font-size:.72rem;
-      font-weight:700; color:rgba(0,0,0,.55); border-right:1px solid rgba(0,0,0,.18); }
-    .cycle .mon:last-child { border-right:none; }
-    .today { position:absolute; top:-6px; bottom:-6px; width:3px; background:#fff; box-shadow:0 0 12px #fff; }
-    .legend { display:flex; gap:16px; flex-wrap:wrap; margin-top:10px; font-size:.8rem; color:var(--muted); }
-    .legend span { display:inline-flex; align-items:center; gap:6px; }
-    .legend i { width:11px; height:11px; border-radius:3px; display:inline-block; }
+    /* Felt */
+    .lands { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 36px clamp(28px, 4vw, 56px); margin-top: 28px; }
+    .land > .mute { margin-bottom: 12px; }
+    .area { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: none; cursor: pointer;
+      border: 0; border-top: 1px solid var(--line); padding: 14px 10px; margin: 0 -10px; width: calc(100% + 20px); }
+    .area:hover, .area[aria-pressed=true] { background: var(--soft); }
+    .area[aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--ink); border-radius: 8px; }
+    .area[aria-pressed=true] .scale i { box-shadow: 0 0 0 3px var(--soft); }
+    .area:focus-visible { outline: 3px solid var(--down); outline-offset: 2px; }
+    .area .h { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .area .h b { font-weight: 600; font-size: 17px; }
+    .area .w { font-weight: 600; white-space: nowrap; }
+    .area .s { font-size: 14px; color: var(--mute); }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 7px; }
+    #plantChart, #rainChart { height: 230px; margin-top: 18px; color: var(--mute); }
+    #detail h2 { margin-bottom: 28px; }
 
-    .chips { display:flex; flex-direction:column; gap:14px; }
-    .chip { display:flex; align-items:center; gap:14px; background:var(--panel2);
-      border:1px solid var(--border); border-radius:12px; padding:14px 16px; border-left:5px solid var(--c,var(--muted)); }
-    .chip .ic { font-size:1.6rem; }
-    .chip .big { font-size:1.5rem; font-weight:800; }
-    .chip .lbl { font-size:.82rem; color:var(--muted); }
-
-    #map { height:330px; border-radius:12px; }
-    .leaflet-tooltip { background:#0e1626; border:1px solid var(--border); color:var(--text); }
+    .foot { font-size: 14px; color: var(--mute); padding-block: 24px; }
+    #tip { position: fixed; z-index: 9; pointer-events: none; padding: 7px 11px; border-radius: 8px; font-size: 14px; line-height: 1.35;
+      background: var(--ink); color: var(--bg); opacity: 0; }
+    @media (max-width: 760px) {
+      .two, .sig { grid-template-columns: minmax(0, 1fr); }
+      .row { grid-template-columns: minmax(0, 1fr) auto; }
+      .row .g { grid-column: 1 / -1; grid-row: 2; }
+    }
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="logo"><span class="dot"></span> CROPWATCH</div>
-    <select id="region"></select>
-    <select id="area"></select>
-    <a href="sugar11.html" style="color:var(--amber);text-decoration:none;font-size:.85rem;font-weight:700;">No. 11 →</a>
-    <div class="meta" id="meta"></div>
-  </div>
+  <header class="hero band"><div class="in">
+    <div class="top">
+      <div><h1>Sukkerprisen</h1><div class="price num" id="price">–</div></div>
+      <dl class="facts" id="facts"></dl>
+    </div>
+    <svg id="priceChart" role="img" aria-label="Sukkerprisen det siste året"></svg>
+  </div></header>
 
   <main>
-    <div class="hero">
-      <div class="tile" id="tileVeg"></div>
-      <div class="tile" id="tileCycle"></div>
-      <div class="tile" id="tileEnso"></div>
-    </div>
+    <section class="band soft" id="signalBand" hidden><div class="in sig" id="signal"></div></section>
 
-    <div class="panel cyclewrap">
-      <div class="ptitle" id="cycleTitle">Vekstsyklus</div>
-      <div class="cycle" id="cycleBar"></div>
-      <div class="legend" id="cycleLegend"></div>
-    </div>
+    <section class="band" id="driverBand"><div class="in">
+      <h2 id="pullTitle">Hva trekker prisen</h2>
+      <div class="score" id="score" aria-hidden="true"></div>
+      <div class="rows" id="rows"></div>
+      <div class="old" id="old" hidden></div>
+    </div></section>
 
-    <div class="grid2">
-      <div class="panel">
-        <div class="ptitle">Plantehelse mot normalt</div>
-        <canvas id="ndviChart"></canvas>
+    <section class="band soft"><div class="in two">
+      <div>
+        <h2 id="ensoTitle">El Niño</h2>
+        <svg id="ensoChart" role="img" aria-label="El Niño og La Niña de siste tre årene"></svg>
       </div>
-      <div class="panel">
-        <div class="ptitle" id="ensoTitle">El Niño gjennom tiden</div>
-        <canvas id="ensoChart"></canvas>
+      <div>
+        <h2>Sesongen i år</h2>
+        <div class="cal" id="cal"></div>
+        <div class="key">
+          <span><i style="--k:var(--harvest)"></i>Høsting</span>
+          <span><i style="--k:var(--grow)"></i>Vekst</span>
+          <span><i class="line" style="--k:var(--ink)"></i>I dag</span>
+        </div>
       </div>
-    </div>
+    </div></section>
 
-    <div class="grid2b">
-      <div class="panel">
-        <div class="ptitle">Nedbør mot normalt</div>
-        <canvas id="rainChart"></canvas>
-      </div>
-      <div class="panel">
-        <div class="ptitle">Stress siste 30 dager</div>
-        <div class="chips" id="stress"></div>
-      </div>
-    </div>
+    <section class="band"><div class="in">
+      <h2 id="fieldTitle">Sukkerfeltene</h2>
+      <div class="lands" id="lands"></div>
+    </div></section>
 
-    <div class="panel">
-      <div class="ptitle">Dyrkingsområder</div>
-      <div id="map"></div>
-    </div>
+    <section class="band soft" id="detail"><div class="in">
+      <h2 id="areaTitle"></h2>
+      <div class="two">
+        <div><h3>Plantehelse mot normalt</h3><svg id="plantChart" role="img" aria-label="Plantehelse mot normalt det siste året"></svg></div>
+        <div><h3>Regn per uke</h3><svg id="rainChart" role="img" aria-label="Regn per uke mot normalt"></svg>
+          <div class="key">
+            <span><i style="--k:var(--down)"></i>I år</span>
+            <span><i style="--k:var(--ink);height:3px;vertical-align:4px"></i>Normalt</span>
+          </div></div>
+      </div>
+    </div></section>
   </main>
-
+  <footer class="band foot"><div class="in" id="foot"></div></footer>
+  <div id="tip" role="status"></div>
   <script src="app.js"></script>
 </body>
 </html>

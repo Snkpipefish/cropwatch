@@ -128,7 +128,7 @@ def main() -> None:
     # 3) Kopier dashbordet inn i docs/. (sugar11-dataene bygges av det lokale
     #    scripts/export_sugar11.py – her kopieres bare frontend-filene.)
     print("Kopierer frontend ...")
-    for name in ("index.html", "app.js", "sugar11.html", "sugar11.js"):
+    for name in ("index.html", "app.js", "sugar11.html"):
         if (FRONTEND / name).exists():
             shutil.copy2(FRONTEND / name, DOCS / name)
             print(f"  kopierte {name}")

@@ -29,7 +29,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import sugar_signal  # noqa: E402
 from export_sugar11 import (  # noqa: E402
-    DOCS, enso, frost, ndvi, percentile_of_last, pressures, season, yahoo_closes,
+    DOCS, MAX_AGE_DAYS, enso, frost, ndvi, percentile_of_last, pressures,
+    price_section, season, yahoo_closes,
 )
 
 SUGAR11_JSON = DOCS / "data" / "sugar11.json"
@@ -39,17 +40,7 @@ CARRY_SECTIONS = ("ethanol", "unica", "india", "cot", "bedrock")
 
 
 def price():
-    rows = yahoo_closes("SB=F", "1y")
-    closes = [v for _, v in rows]
-    last = closes[-1]
-    chg5 = round(100 * (last / closes[-6] - 1), 2) if len(closes) > 6 else None
-    return {
-        "asof": rows[-1][0],
-        "close": round(last, 2),
-        "chg_5d_pct": chg5,
-        "pct_1y": percentile_of_last(closes[-252:]),
-        "spark": [round(v, 2) for v in closes[-90:]],
-    }
+    return price_section(yahoo_closes("SB=F", "1y"))
 
 
 def brl():
@@ -81,6 +72,7 @@ def main() -> None:
     out = {
         "built_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "built_by": "cloud",
+        "max_age_days": MAX_AGE_DAYS,
     }
     for name, fn in (("price", price), ("brl", brl), ("enso", enso),
                      ("ndvi", ndvi), ("frost", frost), ("season", season)):

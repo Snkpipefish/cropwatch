@@ -9,7 +9,7 @@ Fargekoding:
 from __future__ import annotations
 
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 
 def _doy(d: date) -> int:
@@ -113,6 +113,52 @@ def rainfall_vs_normal(weather, yellow: float = 0.85, red: float = 0.6) -> dict:
         ratio = round(latest["cumulative_mm"] / latest["baseline_mm"], 2)
         status = "red" if ratio < red else "yellow" if ratio < yellow else "green"
     return {"series": series, "latest": latest, "ratio_to_normal": ratio, "status": status}
+
+
+def rain_recent(weather, weeks: int = 13) -> dict:
+    """Regn siste uker mot samme uker i tidligere år.
+
+    Rullende vindu, så tallet beskriver forholdene NÅ (og nullstilles ikke
+    1. januar slik «hittil i år» gjør). Er det normalt nesten ikke regn på
+    denne tiden av året, er status "dry_season" – da er tørke som ventet.
+    """
+    by_date = {w.date: w.precip_mm for w in weather if w.precip_mm is not None}
+    if not by_date:
+        return {"weeks": [], "total_mm": None, "normal_mm": None,
+                "ratio": None, "status": "unknown", "asof": None}
+    last = max(by_date)
+    years_back = range(1, last.year - min(by_date).year + 1)
+
+    def week_sum(end: date) -> float | None:
+        vals = [by_date.get(end - timedelta(days=i)) for i in range(7)]
+        vals = [v for v in vals if v is not None]
+        # Krev nesten hel uke, ellers blir summen kunstig lav.
+        return sum(vals) * 7 / len(vals) if len(vals) >= 5 else None
+
+    out = []
+    for i in range(weeks - 1, -1, -1):
+        end = last - timedelta(days=7 * i)
+        past = [week_sum(end - timedelta(days=round(365.25 * y))) for y in years_back]
+        past = [v for v in past if v is not None]
+        now = week_sum(end)
+        out.append({
+            "week_end": end.isoformat(),
+            "mm": round(now, 1) if now is not None else None,
+            "normal_mm": round(sum(past) / len(past), 1) if past else None,
+        })
+    both = [w for w in out if w["mm"] is not None and w["normal_mm"] is not None]
+    total = round(sum(w["mm"] for w in both), 1)
+    normal = round(sum(w["normal_mm"] for w in both), 1)
+    ratio = round(total / normal, 2) if normal else None
+    if not both:
+        status = "unknown"
+    elif normal < 30:
+        status = "dry_season"
+    else:
+        status = ("red" if ratio < 0.6 else "yellow" if ratio < 0.85
+                  else "wet" if ratio > 1.3 else "green")
+    return {"weeks": out, "total_mm": total, "normal_mm": normal,
+            "ratio": ratio, "status": status, "asof": last.isoformat()}
 
 
 # ---- Growing degree days ---------------------------------------------------

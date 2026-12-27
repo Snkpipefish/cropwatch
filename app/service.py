@@ -183,6 +183,7 @@ def area_status(region: Region, area_id: str) -> dict:
 
     ndvi_res = compute.ndvi_with_baseline(ndvi)
     rain_res = compute.rainfall_vs_normal(weather)
+    rain_recent = compute.rain_recent(weather)
     gdd_res = compute.growing_degree_days(weather, region.growing.base_temp_c)
     heat_res = compute.heat_stress(weather, region.growing.heat_stress_temp_c)
     drought_res = compute.drought_stress(weather)
@@ -191,6 +192,7 @@ def area_status(region: Region, area_id: str) -> dict:
         "area_id": area_id,
         "ndvi": ndvi_res,
         "rainfall": rain_res,
+        "rain_recent": rain_recent,
         "gdd": gdd_res,
         "heat_stress": heat_res,
         "drought_stress": drought_res,

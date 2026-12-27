@@ -14,11 +14,18 @@ Første region er **sukkerrør i Brasil**.
 
 ## Hva du ser i dashbordet
 
-- **Vegetasjon (NDVI):** hvor grønn og frodig vegetasjonen er, målt fra satellitt,
-  sammenlignet med snittet for samme årstid de siste årene.
-- **Nedbør hittil i år:** hvor mye regn som har falt i år mot et normalår.
-- **Varmestress:** antall svært varme dager siste måned.
-- **Tørkestress:** lengste tørre periode siste måned.
+Alt ligger på én side, ovenfra og ned:
+
+- **Sukkerprisen:** prisen nå og det siste året.
+- **Signal:** AI-vurdering under utprøving, nivåer og kostnader hos Skilling, og
+  viktige nyheter.
+- **Hva trekker prisen:** hver driver med retning (opp, ned eller nøytral) og
+  datoen tallet gjelder. Tall som er for gamle telles ikke med, men står for seg
+  under «Venter på nye tall». Aldersgrensene står i `MAX_AGE_DAYS` i
+  `scripts/export_sugar11.py`.
+- **El Niño og sesong:** utviklingen de siste tre årene, og når hvert land høster.
+- **Sukkerfeltene:** plantehelse (målt fra satellitt) mot normalt for årstiden,
+  og regn de siste 13 ukene. Trykk på et felt for å se grafene.
 
 Farger: **grønn** = normalt eller bra, **gul** = følg med, **rød** = tydelig avvik.
 
@@ -70,7 +77,7 @@ en ny konfigurasjonsfil.
 3. Åpne den nye filen og endre verdiene: navn, råvare, og dyrkingsområdene med
    deres koordinater (breddegrad `lat` og lengdegrad `lon`). Filen har
    forklarende kommentarer på hver linje.
-4. Start appen på nytt. Den nye regionen dukker opp i nedtrekksmenyen automatisk.
+4. Start appen på nytt. Den nye regionen dukker opp på siden automatisk.
 
 Slik finner du koordinater: søk opp stedet på et kart, høyreklikk og kopier
 breddegrad/lengdegrad (lat/lon).
@@ -88,7 +95,7 @@ app/
 ├── scheduler.py      ← henter automatisk med riktig frekvens
 ├── service.py        ← limet mellom delene
 └── main.py           ← nettappen (API + dashbord)
-frontend/             ← selve dashbordet (kart + grafer)
+frontend/             ← selve dashbordet (én side)
 ```
 
 **Bytte NDVI-kilde senere?** NDVI-connectoren er bygget for å kunne byttes ut
