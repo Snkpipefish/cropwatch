@@ -1,38 +1,45 @@
 {
- "made_utc": "2026-12-27T12:10:34+00:00",
+ "made_utc": "2026-12-27T13:11:14+00:00",
  "model": "claude-sonnet-5-6",
- "read": 71,
+ "read": 46,
  "side": "wait",
  "confidence": "høy",
- "reason": "Overskriftene viser ikke noe nytt og konkret som endrer tilbud eller etterspørsel i verdensmarkedet nok til å handle.",
+ "reason": "Overskriftene viser ingen ny og konkret endring i tilbud eller etterspørsel som kan flytte verdensprisen minst fem prosent.",
  "news": [
   {
-   "text": "Rolig julehandel; ventet underskudd i verden støtter prisen",
-   "effect": 0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTFOOUs5X0hMeUxFSjBtd24wcEVzMnJaXzl0ZFhDMEVIbmpvd2NnS0g3WEx5R181UVhyWkhfSHRSN2Vub2FVMTR4d21STGlSV09ZTHA3SnlvVG9FcWFuam1qanNCMjZoZ0N1TWlZNnpSTTNQTUpjMHhQTXdSUnZwYTV0RFMwVG8wdmNWN0VxOWlVbEE2SXBmcnBrVHFockF5TDFmbWVhSElnSlZtVzhRMGJ3?oc=5",
-   "source": "ChiniMandi",
-   "date": "2026-12-25"
-  },
-  {
-   "text": "India bruker mindre sukkerrør til etanol, altså mer til sukker",
+   "text": "India begrenser etanol fra sukkerrør, som kan gi mer sukker",
    "effect": -1,
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlBORTBqYkdwTk11eXhzMUdqc1dNSHhzNmYtZmpfSmxLZUgxaDFfQU16V0ZzUGp3cTVGSFI5LWhlMktjeXRyUlItQzBVWlpEdUVJNkllNFcxazB2T2xRb0RLVUF1cmdDX1JfWjU1UUJjbFBFamhkUnJvQjlNNTFkV2dOVHJqSWZtMnNScmlpTWM5Zzl4VUFVXzYzYnIyRWNXUXprYnJPNzN6QXdo?oc=5",
-   "source": "ChiniMandi",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOG84blpYSEdqemhBWndWZTRVNXREdXc5SEM3U3FqMFQ2QTBxaGgtMGo3WWpkdGNVblUyTzZleE8wY1lOSmc0eWdzdEU0N2RxMEU5Y3V4T3F3dzQxRjZCNEdyMDBZdlZDR1JaVlRWMkd4bk9uQ3hOWWNZeElhQlBVSGFQNTBDRlRMQ3pjOXV2UkFKN0RYWVZZTnJvbEJjNzhkelRzVE80cUZUVVBNTkh4NUZjYw?oc=5",
+   "source": "BioEnergy Times",
    "date": "2026-12-26"
   },
   {
-   "text": "Sukkerprisen i India faller etter strammere statlig kontroll",
+   "text": "Brasils sukkerrøravling ventes å nå 694 millioner tonn",
+   "effect": -1,
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQ3bVVvaUdMN0hZQm9ocVFaWXVxbkREQ3g2QTZzbWJ6bE40MFZuMG5iX2hFWlE4UUctc3FWODFRdG1LZ2Fyb3NMX2I4VXZuTFZhU21MMkp4b3ZwSkpLVVBiME82QTFfTjZXOGg3SnR2V0hzNU1GaXlhczlXYzRSV214akdUYldJRmdCckY0OWszaDZ5Sy04?oc=5",
+   "source": "MINUTO MT",
+   "date": "2026-12-26"
+  },
+  {
+   "text": "Sukkerprisen i India faller 20 prosent etter strammere tilsyn",
    "effect": 0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSV9RQXlMN3JHX1ZxTHJEMXRNVDVfNmZtdm16THhWMFNHZmdCY0lVWFlvQ2cwRGE1V0N4aTdZRHZFVUhRMWlTa0RySjk5SVVVZVNfTk9jLTlad0drb25heWdIcS1kTjhyWlMyVEwtOGNLQ0oyLVAwUjZMUXVpbHpWYlN1Y0lLNEZsTHNjZGtDeVV6OUpxakZ0WjV4dWNjc2puYi00MlNkWXAzNDFjcm1qUXZB?oc=5",
    "source": "DD News",
    "date": "2026-12-26"
   },
   {
-   "text": "Brasils sukkerrørhøst ventes å nå 694 millioner tonn",
+   "text": "Tørke, regn og varme kan true avlinger i Brasil",
    "effect": 0,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQ3bVVvaUdMN0hZQm9ocVFaWXVxbkREQ3g2QTZzbWJ6bE40MFZuMG5iX2hFWlE4UUctc3FWODFRdG1LZ2Fyb3NMX2I4VXZuTFZhU21MMkp4b3ZwSkpLVVBiME82QTFfTjZXOGg3SnR2V0hzNU1GaXlhczlXYzRSV214akdUYldJRmdCckY0OWszaDZ5Sy04?oc=5",
-   "source": "MINUTO MT",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk8tX2ZVRjZUc2xWc2lxMmI3NHBXbXhsSHJldUZrcktvWXhOZ2dPZHlJYzJLeHJNTFlxNXFiWjFDa1h5Z3NHa2p5SExKUG10cVhCRl8zY0lCTUFjNmhFckJsR1lhWkJjUTZVUG0wTkE1c3U1OTZTV0pnU3lIUlYxUVlCUHZCX2I4U1pTTnFlSjdaQ0dvVjlhWU9lU3FDMm5QWnY5Z3BMSFlwbHpnMGc?oc=5",
+   "source": "CONEXÃO MT",
    "date": "2026-12-26"
+  },
+  {
+   "text": "Fabrikker i en pakistansk provins stanser pressing etter priskrangel",
+   "effect": 0,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkxwSzlfMWg1WWZRY0dNMGVvSkEzSEo2dVZPV0p2emdqeDdQQWFyNVVjRkJPRWNrWHR0R2M3T2tqOEkxWmVjbGRTcmMtdUlvMlJ5MkliY1NsWUhKSWRvVEtCY3lSMVFuUDV3WW1IbTBWcE1kZ1RDRzRaa1lHckI1aWUtdnR6TElEMkMyNFpEMGdvNi1NNzZDZG0tXzNEY1hZTVFxRkYtX3BuWXd6UEZMSlpFVzdGQUwydEFtakczcWdCanV4VjFZTl96TnNBWVQ0YzhoalNDVmU?oc=5",
+   "source": "Profit by Pakistan Today",
+   "date": "2026-12-25"
   }
  ]
 }
