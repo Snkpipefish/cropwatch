@@ -1,5 +1,5 @@
 {
-  "built_utc": "2026-12-26T20:33:51+00:00",
+  "built_utc": "2026-12-27T00:14:11+00:00",
   "built_by": "cloud",
   "price": {
     "asof": "2026-12-24",
@@ -234,7 +234,7 @@
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-26",
+    "asof": "2026-12-27",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
