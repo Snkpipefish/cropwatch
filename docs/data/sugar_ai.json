@@ -1,45 +1,45 @@
 {
- "made_utc": "2026-12-27T13:11:14+00:00",
+ "made_utc": "2026-12-28T13:40:08+00:00",
  "model": "claude-sonnet-5-6",
- "read": 46,
+ "read": 54,
  "side": "wait",
  "confidence": "høy",
- "reason": "Overskriftene viser ingen ny og konkret endring i tilbud eller etterspørsel som kan flytte verdensprisen minst fem prosent.",
+ "reason": "Ingen av overskriftene viser noe nytt og konkret som endrer tilbud eller etterspørsel i verden.",
  "news": [
   {
-   "text": "India begrenser etanol fra sukkerrør, som kan gi mer sukker",
+   "text": "India begrenser sukker til etanol, så mer kan bli sukker",
    "effect": -1,
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOG84blpYSEdqemhBWndWZTRVNXREdXc5SEM3U3FqMFQ2QTBxaGgtMGo3WWpkdGNVblUyTzZleE8wY1lOSmc0eWdzdEU0N2RxMEU5Y3V4T3F3dzQxRjZCNEdyMDBZdlZDR1JaVlRWMkd4bk9uQ3hOWWNZeElhQlBVSGFQNTBDRlRMQ3pjOXV2UkFKN0RYWVZZTnJvbEJjNzhkelRzVE80cUZUVVBNTkh4NUZjYw?oc=5",
    "source": "BioEnergy Times",
    "date": "2026-12-26"
   },
   {
-   "text": "Brasils sukkerrøravling ventes å nå 694 millioner tonn",
+   "text": "Brasils avling av sukkerrør ventes å nå 694 millioner tonn",
    "effect": -1,
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQ3bVVvaUdMN0hZQm9ocVFaWXVxbkREQ3g2QTZzbWJ6bE40MFZuMG5iX2hFWlE4UUctc3FWODFRdG1LZ2Fyb3NMX2I4VXZuTFZhU21MMkp4b3ZwSkpLVVBiME82QTFfTjZXOGg3SnR2V0hzNU1GaXlhczlXYzRSV214akdUYldJRmdCckY0OWszaDZ5Sy04?oc=5",
    "source": "MINUTO MT",
    "date": "2026-12-26"
   },
   {
-   "text": "Sukkerprisen i India faller 20 prosent etter strammere tilsyn",
+   "text": "Oljeprisen faller fordi frykten for lite tilbud avtar",
+   "effect": -1,
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-27"
+  },
+  {
+   "text": "Stort tilbud holder sukkerprisen i Kina svak og urolig",
+   "effect": -1,
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ySHhWaXlPb3NJQ21VSFhCZlFTRGVNVmdBZXNXUjhqRzF6UXhRU3JabDZlN2tMTEJFWHF5UDlvVThkZkxxT2g2aG1uQV91a0c3M3EzTEtaQTVyaktsbVE?oc=5",
+   "source": "Sunsirs",
+   "date": "2026-12-28"
+  },
+  {
+   "text": "Sukkerprisen i India faller etter strammere statlig styring av tilbudet",
    "effect": 0,
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSV9RQXlMN3JHX1ZxTHJEMXRNVDVfNmZtdm16THhWMFNHZmdCY0lVWFlvQ2cwRGE1V0N4aTdZRHZFVUhRMWlTa0RySjk5SVVVZVNfTk9jLTlad0drb25heWdIcS1kTjhyWlMyVEwtOGNLQ0oyLVAwUjZMUXVpbHpWYlN1Y0lLNEZsTHNjZGtDeVV6OUpxakZ0WjV4dWNjc2puYi00MlNkWXAzNDFjcm1qUXZB?oc=5",
    "source": "DD News",
    "date": "2026-12-26"
-  },
-  {
-   "text": "Tørke, regn og varme kan true avlinger i Brasil",
-   "effect": 0,
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk8tX2ZVRjZUc2xWc2lxMmI3NHBXbXhsSHJldUZrcktvWXhOZ2dPZHlJYzJLeHJNTFlxNXFiWjFDa1h5Z3NHa2p5SExKUG10cVhCRl8zY0lCTUFjNmhFckJsR1lhWkJjUTZVUG0wTkE1c3U1OTZTV0pnU3lIUlYxUVlCUHZCX2I4U1pTTnFlSjdaQ0dvVjlhWU9lU3FDMm5QWnY5Z3BMSFlwbHpnMGc?oc=5",
-   "source": "CONEXÃO MT",
-   "date": "2026-12-26"
-  },
-  {
-   "text": "Fabrikker i en pakistansk provins stanser pressing etter priskrangel",
-   "effect": 0,
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTkxwSzlfMWg1WWZRY0dNMGVvSkEzSEo2dVZPV0p2emdqeDdQQWFyNVVjRkJPRWNrWHR0R2M3T2tqOEkxWmVjbGRTcmMtdUlvMlJ5MkliY1NsWUhKSWRvVEtCY3lSMVFuUDV3WW1IbTBWcE1kZ1RDRzRaa1lHckI1aWUtdnR6TElEMkMyNFpEMGdvNi1NNzZDZG0tXzNEY1hZTVFxRkYtX3BuWXd6UEZMSlpFVzdGQUwydEFtakczcWdCanV4VjFZTl96TnNBWVQ0YzhoalNDVmU?oc=5",
-   "source": "Profit by Pakistan Today",
-   "date": "2026-12-25"
   }
  ]
 }
