@@ -1,45 +1,45 @@
 {
- "made_utc": "2026-12-28T13:40:08+00:00",
+ "made_utc": "2026-12-29T14:15:00+00:00",
  "model": "claude-sonnet-5-6",
- "read": 54,
+ "read": 94,
  "side": "wait",
- "confidence": "høy",
- "reason": "Ingen av overskriftene viser noe nytt og konkret som endrer tilbud eller etterspørsel i verden.",
+ "confidence": "middels",
+ "reason": "Indias sukkerimport støtter prisen, men svak brasiliansk valuta trekker ned, og ingenting tyder klart nok på en bevegelse på minst 5 prosent.",
  "news": [
   {
-   "text": "India begrenser sukker til etanol, så mer kan bli sukker",
-   "effect": -1,
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOG84blpYSEdqemhBWndWZTRVNXREdXc5SEM3U3FqMFQ2QTBxaGgtMGo3WWpkdGNVblUyTzZleE8wY1lOSmc0eWdzdEU0N2RxMEU5Y3V4T3F3dzQxRjZCNEdyMDBZdlZDR1JaVlRWMkd4bk9uQ3hOWWNZeElhQlBVSGFQNTBDRlRMQ3pjOXV2UkFKN0RYWVZZTnJvbEJjNzhkelRzVE80cUZUVVBNTkh4NUZjYw?oc=5",
-   "source": "BioEnergy Times",
-   "date": "2026-12-26"
+   "text": "Indias sukkerimport kan øke til 3 millioner tonn",
+   "effect": 1,
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXRmNnprV0NxNjJLcWtaQVpFX080OHBETzFZSm1DNnNvZXVpenpSRTRISjJIbDQ3MFYzS1FQTWdjRFV1ZGJWR3BiMXVQUEtUdG9ISjB2b1o3b1dzTUdGTnd6ejFnQVRWbC03ZUtkTm9kRFp4Q2xzcmZRcTJBR2cxMzFhbk5ETGduNG5YYkR3ai1Qd2xMLThLc2FaNVVudWZmdEdBN3UwQnVjc1BzRUlvelJVdXU4RXdYaXAyaWZSRnlIb2ZJSTN2aHNJWnh3eTg?oc=5",
+   "source": "KNN India",
+   "date": "2026-12-29"
   },
   {
-   "text": "Brasils avling av sukkerrør ventes å nå 694 millioner tonn",
-   "effect": -1,
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzQ3bVVvaUdMN0hZQm9ocVFaWXVxbkREQ3g2QTZzbWJ6bE40MFZuMG5iX2hFWlE4UUctc3FWODFRdG1LZ2Fyb3NMX2I4VXZuTFZhU21MMkp4b3ZwSkpLVVBiME82QTFfTjZXOGg3SnR2V0hzNU1GaXlhczlXYzRSV214akdUYldJRmdCckY0OWszaDZ5Sy04?oc=5",
-   "source": "MINUTO MT",
-   "date": "2026-12-26"
+   "text": "Indias sukkerlager er lavest på tre år, usikre utsikter",
+   "effect": 1,
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2o1S1lGaEdJVUdXejBfNUFVaXZ2cEZFRnpYUG9oZ05lMlBRcjZjTEdSV2pkOWZ0ZUtTU191ZHN4ZndoNVpoRW1RTEFrbTlURHI2OWNkeXBLVl9Vc2doWTNVZVZiMmF5X3FMOWRCMVRQRHQwT240Y0NTUnFhTFVmUnd1WHNQbGYwbkhXazNaZm1WSUpSbXh0Q0V5X3ZhdGZXdGt2VUdlQUFWRy1IRmpuN0ZPTlVYU3cyRVk0cVBPSUo1TWN2RHFGcFFtLWRpYWJFbUlHaFVXQzRYcElJ0gHjAUFVX3lxTE90QmxrV3NwNXJoNFN4eVctcWFGR2djYjk3b1E2UG9vM01nWk9qOVIyY09FVlNOWUUxRUZMa0xsWWsxQzdmeWlwTzFGOE4zLUt1Sl9VVFI5OTl0VTdadWIxRWo4UzRpZmhVUUxQdThodWl6eHpOSU1pUzRzeS0tZmVjQmRoTEplSjRJR053THhobmU1ZzVwdWdnbkgyam1iSG5aNG1iY1NCb2N1V0RrMXB5NzlaV3loZnB2Skc4YjhhcUlZTGUtS3pleExhY3d1NWVvNk9nem8xWjdvMTE0ekRiQjJZ?oc=5",
+   "source": "The Financial Express",
+   "date": "2026-12-29"
   },
   {
-   "text": "Oljeprisen faller fordi frykten for lite tilbud avtar",
-   "effect": -1,
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-27"
+   "text": "India åpner en ny vei for tollfri sukkerimport",
+   "effect": 1,
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkdBcGFaQmo5SFRYbHY3RlhjcjJQV1ViSjh6eW1vcFU4bXN6d3ZPQl9iV0tEbHFfUkhSOFF5MmdNQ0NxMk5BRlVLdjh5d3pRQ01PVHAxZWNjX2NfSlctNEhDSGF0OGpCV1B0WjRoaE42SWJxX1k3M3pkb3pka2xydg?oc=5",
+   "source": "PRESS Insider",
+   "date": "2026-12-29"
   },
   {
-   "text": "Stort tilbud holder sukkerprisen i Kina svak og urolig",
+   "text": "Svak brasiliansk valuta presser sukkerprisen ned",
    "effect": -1,
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ySHhWaXlPb3NJQ21VSFhCZlFTRGVNVmdBZXNXUjhqRzF6UXhRU3JabDZlN2tMTEJFWHF5UDlvVThkZkxxT2g2aG1uQV91a0c3M3EzTEtaQTVyaktsbVE?oc=5",
-   "source": "Sunsirs",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEREa0sxcVpzSkVVOG1ubXJRaVZqcFUwUl9oS19VODA5XzNTRmp6YkhCSDMxNnZxRXZyVDlZLUxzbHlaN0NyMDV2cFZYQVNObWFTN2Q0ei1WRlUwVEtkblBVck9vQ1lvQ1NIR2wzYTB1Wkw1UTk5emFYcTZ6U0VYTWU1N1ZVaE81cng3Z2E4ZGRoSlRRN196eg?oc=5",
+   "source": "Barchart.com",
    "date": "2026-12-28"
   },
   {
-   "text": "Sukkerprisen i India faller etter strammere statlig styring av tilbudet",
-   "effect": 0,
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSV9RQXlMN3JHX1ZxTHJEMXRNVDVfNmZtdm16THhWMFNHZmdCY0lVWFlvQ2cwRGE1V0N4aTdZRHZFVUhRMWlTa0RySjk5SVVVZVNfTk9jLTlad0drb25heWdIcS1kTjhyWlMyVEwtOGNLQ0oyLVAwUjZMUXVpbHpWYlN1Y0lLNEZsTHNjZGtDeVV6OUpxakZ0WjV4dWNjc2puYi00MlNkWXAzNDFjcm1qUXZB?oc=5",
-   "source": "DD News",
-   "date": "2026-12-26"
+   "text": "Brasils offisielle prognose viser 3,1 prosent mer sukkerrør",
+   "effect": -1,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnV4Tm16QU5HY0d1Skt2QUIzYUZoQllDWVdyU0k0Vy1Ca3ZlM3MxZzlZNG5SZG5fVkw5akxFMnRiNkxUMk84V0tDR1BQRzZZY3k1S21nWng3dGNsNU9GVGtyTTZFUmtXdE9DUjhSX0JMYllrS0RiUExJaU96VXN5SzFpWlk5Z3NCN0w4bXdORThpN1RITW13MXZlZE5TMktIRnFBZUdKaElUTldDRUxoSnZlS18wWjBRSUxPN1pvTXJ6RFQ4?oc=5",
+   "source": "NX1",
+   "date": "2026-12-28"
   }
  ]
 }
