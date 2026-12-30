@@ -1,5 +1,6 @@
 {
-  "built_utc": "2026-12-30T06:21:20+00:00",
+  "built_utc": "2026-12-30T16:41:09+00:00",
+  "built_by": "cloud",
   "max_age_days": {
     "price": 6,
     "brl": 6,
@@ -14,10 +15,10 @@
     "india": 120
   },
   "price": {
-    "asof": "2026-12-29",
-    "close": 17.17,
-    "chg_5d_pct": -2.22,
-    "pct_1y": 64.4,
+    "asof": "2026-12-30",
+    "close": 17.06,
+    "chg_5d_pct": -2.07,
+    "pct_1y": 63.3,
     "series": [
       [
         "2025-12-30",
@@ -1022,40 +1023,19 @@
       [
         "2026-12-29",
         17.17
+      ],
+      [
+        "2026-12-30",
+        17.06
       ]
     ]
   },
   "brl": {
     "asof": "2026-12-30",
     "source": "Yahoo",
-    "usdbrl": 5.6739,
-    "chg_5d_pct": 0.59,
-    "pct_3y": 79.1
-  },
-  "ethanol": {
-    "asof": "2026-11-30",
-    "eth_brl_liter": 4.32,
-    "ratio_pct_3y": 71.0
-  },
-  "unica": {
-    "asof": "2026-10-01",
-    "period": null,
-    "crop_year": "2026/2027",
-    "mix_sugar_pct": 47.32,
-    "mix_sugar_pct_prev": 52.7,
-    "sugar_production_yoy_pct": -13.8,
-    "crush_yoy_pct": -2.14
-  },
-  "india": {
-    "asof": "2026-08-01",
-    "exports_12m_yoy_pct": -0.5
-  },
-  "cot": {
-    "asof": "2026-12-21",
-    "mm_net": 128215,
-    "open_interest": 1109433,
-    "pct_52w": 64.7,
-    "extreme": false
+    "usdbrl": 5.7015,
+    "chg_5d_pct": 1.08,
+    "pct_3y": 82.6
   },
   "enso": {
     "asof": "2026-10-01",
@@ -1190,6 +1170,31 @@
     "score": 0.9,
     "month": 12
   },
+  "ethanol": {
+    "asof": "2026-11-30",
+    "eth_brl_liter": 4.32,
+    "ratio_pct_3y": 71.0
+  },
+  "unica": {
+    "asof": "2026-10-01",
+    "period": null,
+    "crop_year": "2026/2027",
+    "mix_sugar_pct": 47.32,
+    "mix_sugar_pct_prev": 52.7,
+    "sugar_production_yoy_pct": -13.8,
+    "crush_yoy_pct": -2.14
+  },
+  "india": {
+    "asof": "2026-08-01",
+    "exports_12m_yoy_pct": -0.5
+  },
+  "cot": {
+    "asof": "2026-12-21",
+    "mm_net": 128215,
+    "open_interest": 1109433,
+    "pct_52w": 64.7,
+    "extreme": false
+  },
   "bedrock": {
     "asof": "2026-12-30",
     "latest_setup": {
@@ -1208,7 +1213,7 @@
     }
   },
   "pressure": {
-    "brl": 0,
+    "brl": -1,
     "ethanol": 0,
     "unica": 1,
     "india": 0,
