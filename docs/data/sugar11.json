@@ -1,6 +1,5 @@
 {
-  "built_utc": "2026-12-29T22:31:07+00:00",
-  "built_by": "cloud",
+  "built_utc": "2026-12-30T06:21:20+00:00",
   "max_age_days": {
     "price": 6,
     "brl": 6,
@@ -18,12 +17,8 @@
     "asof": "2026-12-29",
     "close": 17.17,
     "chg_5d_pct": -2.22,
-    "pct_1y": 64.5,
+    "pct_1y": 64.4,
     "series": [
-      [
-        "2025-12-29",
-        15.26
-      ],
       [
         "2025-12-30",
         14.84
@@ -1031,11 +1026,36 @@
     ]
   },
   "brl": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "source": "Yahoo",
     "usdbrl": 5.6739,
-    "chg_5d_pct": -0.04,
-    "pct_3y": 79.2
+    "chg_5d_pct": 0.59,
+    "pct_3y": 79.1
+  },
+  "ethanol": {
+    "asof": "2026-11-30",
+    "eth_brl_liter": 4.32,
+    "ratio_pct_3y": 71.0
+  },
+  "unica": {
+    "asof": "2026-10-01",
+    "period": null,
+    "crop_year": "2026/2027",
+    "mix_sugar_pct": 47.32,
+    "mix_sugar_pct_prev": 52.7,
+    "sugar_production_yoy_pct": -13.8,
+    "crush_yoy_pct": -2.14
+  },
+  "india": {
+    "asof": "2026-08-01",
+    "exports_12m_yoy_pct": -0.5
+  },
+  "cot": {
+    "asof": "2026-12-21",
+    "mm_net": 128215,
+    "open_interest": 1109433,
+    "pct_52w": 64.7,
+    "extreme": false
   },
   "enso": {
     "asof": "2026-10-01",
@@ -1157,7 +1177,7 @@
     }
   },
   "frost": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "window_active": false,
     "min_temp_14d": 20.3,
     "coldest_date": "2026-12-28",
@@ -1165,39 +1185,20 @@
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "phase": "Vekst (regnsesong)",
     "score": 0.9,
     "month": 12
   },
-  "ethanol": {
-    "asof": "2026-11-30",
-    "eth_brl_liter": 4.32,
-    "ratio_pct_3y": 71.0
-  },
-  "unica": {
-    "asof": "2026-10-01",
-    "period": null,
-    "crop_year": "2026/2027",
-    "mix_sugar_pct": 47.32,
-    "mix_sugar_pct_prev": 52.7,
-    "sugar_production_yoy_pct": -13.8,
-    "crush_yoy_pct": -2.14
-  },
-  "india": {
-    "asof": "2026-08-01",
-    "exports_12m_yoy_pct": -0.5
-  },
-  "cot": {
-    "asof": "2026-12-21",
-    "mm_net": 128215,
-    "open_interest": 1109433,
-    "pct_52w": 64.7,
-    "extreme": false
-  },
   "bedrock": {
-    "asof": "2026-12-28",
-    "latest_setup": null,
+    "asof": "2026-12-30",
+    "latest_setup": {
+      "direction": "buy",
+      "score": 10.54,
+      "grade": "A+",
+      "horizon": "makro",
+      "published": true
+    },
     "floor": {
       "buy": 7.0,
       "sell": 7.0,
@@ -1223,46 +1224,46 @@
     "close": 17.170000076293945,
     "active": null,
     "ai": {
-      "made_utc": "2026-12-29T14:15:00+00:00",
+      "made_utc": "2026-12-30T06:21:40+00:00",
       "model": "claude-sonnet-5-6",
-      "read": 94,
+      "read": 106,
       "side": "wait",
       "confidence": "middels",
-      "reason": "Indias sukkerimport støtter prisen, men svak brasiliansk valuta trekker ned, og ingenting tyder klart nok på en bevegelse på minst 5 prosent.",
+      "reason": "Indias økte import støtter prisen, men overskriftene viser ingen klart ny endring som ventes å gi minst fem prosent utslag.",
       "news": [
         {
-          "text": "Indias sukkerimport kan øke til 3 millioner tonn",
+          "text": "India øker tollfri sukkerimport etter prisfallet på verdensmarkedet",
+          "effect": 1,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDg5UHpSWTU1R1NBeXRiWDRTOENiVGJWcEhNYnJpa0Uxei1fWUJtbXRHTzRMUkZvQ1dTY0NhOVNPQkNNV21BMTFEU1lCSWVlUW1WOFpITHY0V1U2emd0VDBlVnhfM19LbVI4Y0tjaEs0Zm1hLWwyRENOMFVWZ2N3UlNhNlA2Rm5zMDRxbWdCWXhVNFVuRzVXdFRIVVA1c2FLOHZEaUpJSm91Y0RGTkE5SXo0OA?oc=5",
+          "source": "Bloomberg.com",
+          "date": "2026-12-29"
+        },
+        {
+          "text": "Indias import kan bli opptil tre millioner tonn i 2026–27",
           "effect": 1,
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXRmNnprV0NxNjJLcWtaQVpFX080OHBETzFZSm1DNnNvZXVpenpSRTRISjJIbDQ3MFYzS1FQTWdjRFV1ZGJWR3BiMXVQUEtUdG9ISjB2b1o3b1dzTUdGTnd6ejFnQVRWbC03ZUtkTm9kRFp4Q2xzcmZRcTJBR2cxMzFhbk5ETGduNG5YYkR3ai1Qd2xMLThLc2FaNVVudWZmdEdBN3UwQnVjc1BzRUlvelJVdXU4RXdYaXAyaWZSRnlIb2ZJSTN2aHNJWnh3eTg?oc=5",
           "source": "KNN India",
           "date": "2026-12-29"
         },
         {
-          "text": "Indias sukkerlager er lavest på tre år, usikre utsikter",
+          "text": "Indisk bransjeforening venter fem prosent lavere sukkerproduksjon i 2026–27",
           "effect": 1,
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN2o1S1lGaEdJVUdXejBfNUFVaXZ2cEZFRnpYUG9oZ05lMlBRcjZjTEdSV2pkOWZ0ZUtTU191ZHN4ZndoNVpoRW1RTEFrbTlURHI2OWNkeXBLVl9Vc2doWTNVZVZiMmF5X3FMOWRCMVRQRHQwT240Y0NTUnFhTFVmUnd1WHNQbGYwbkhXazNaZm1WSUpSbXh0Q0V5X3ZhdGZXdGt2VUdlQUFWRy1IRmpuN0ZPTlVYU3cyRVk0cVBPSUo1TWN2RHFGcFFtLWRpYWJFbUlHaFVXQzRYcElJ0gHjAUFVX3lxTE90QmxrV3NwNXJoNFN4eVctcWFGR2djYjk3b1E2UG9vM01nWk9qOVIyY09FVlNOWUUxRUZMa0xsWWsxQzdmeWlwTzFGOE4zLUt1Sl9VVFI5OTl0VTdadWIxRWo4UzRpZmhVUUxQdThodWl6eHpOSU1pUzRzeS0tZmVjQmRoTEplSjRJR053THhobmU1ZzVwdWdnbkgyam1iSG5aNG1iY1NCb2N1V0RrMXB5NzlaV3loZnB2Skc4YjhhcUlZTGUtS3pleExhY3d1NWVvNk9nem8xWjdvMTE0ekRiQjJZ?oc=5",
-          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWZ3SENaY3pmSHUzWGZ1MTZhVTcxV3hudmd2OXpTRVJSZmpORmd5bVZjbEJoVzlNVVhWZWZPdHc4VHFIQ0dsRDJ2akUtelRBTllkY05xbDI2OThka3VXY1p1MFE5N1ZXWU9RazVLZHJTU2ZBV0RiSVU3VllXR0MxV2dQTzB3TVFEUEFiSGNQNU9pTG0zMHpfS3JqX0lFVDB4RzVldk5tNktTZm5Fc1RpTTJEUjRZc1NtMXVBWmtfeWlxamlHdHZhVTJHWTN3eXFi?oc=5",
+          "source": "AgroSpectrum India",
           "date": "2026-12-29"
         },
         {
-          "text": "India åpner en ny vei for tollfri sukkerimport",
-          "effect": 1,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkdBcGFaQmo5SFRYbHY3RlhjcjJQV1ViSjh6eW1vcFU4bXN6d3ZPQl9iV0tEbHFfUkhSOFF5MmdNQ0NxMk5BRlVLdjh5d3pRQ01PVHAxZWNjX2NfSlctNEhDSGF0OGpCV1B0WjRoaE42SWJxX1k3M3pkb3pka2xydg?oc=5",
-          "source": "PRESS Insider",
+          "text": "Mulig rekordavling i Brasil 2027/28 kan minske underskuddet i verden",
+          "effect": -1,
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdURWNHpmZVc5TnJWd0loU3g1QTdRSWhpZkxkZ01POTh5QV9TYk1YSlFGNURZZG00Q2pJeXcwTjh5WmxOQzNJMjBOYzl1QXcwd0dhVHVTRnlsdFltWUx0YzZUeC1DMHYwdjZacDBnUnJyNWRibXlxdHc1Ylc3UTVhRWxxWVk2LUNyZ3M4Q3ZsMHBIclM4V3AzdzhYTHZRTnc1bmRDVzdEaWZZYVotcnlQYTB6ejY5OXFKekFUU3A4QURhdDJ2T1BMNDhpSDJVVTNKcWN0c1gxNzExZw?oc=5",
+          "source": "Estação Livre MT",
           "date": "2026-12-29"
         },
         {
-          "text": "Svak brasiliansk valuta presser sukkerprisen ned",
+          "text": "Svakere brasiliansk valuta har presset sukkerprisen ned",
           "effect": -1,
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEREa0sxcVpzSkVVOG1ubXJRaVZqcFUwUl9oS19VODA5XzNTRmp6YkhCSDMxNnZxRXZyVDlZLUxzbHlaN0NyMDV2cFZYQVNObWFTN2Q0ei1WRlUwVEtkblBVck9vQ1lvQ1NIR2wzYTB1Wkw1UTk5emFYcTZ6U0VYTWU1N1ZVaE81cng3Z2E4ZGRoSlRRN196eg?oc=5",
           "source": "Barchart.com",
-          "date": "2026-12-28"
-        },
-        {
-          "text": "Brasils offisielle prognose viser 3,1 prosent mer sukkerrør",
-          "effect": -1,
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnV4Tm16QU5HY0d1Skt2QUIzYUZoQllDWVdyU0k0Vy1Ca3ZlM3MxZzlZNG5SZG5fVkw5akxFMnRiNkxUMk84V0tDR1BQRzZZY3k1S21nWng3dGNsNU9GVGtyTTZFUmtXdE9DUjhSX0JMYllrS0RiUExJaU96VXN5SzFpWlk5Z3NCN0w4bXdORThpN1RITW13MXZlZE5TMktIRnFBZUdKaElUTldDRUxoSnZlS18wWjBRSUxPN1pvTXJ6RFQ4?oc=5",
-          "source": "NX1",
           "date": "2026-12-28"
         }
       ]
@@ -1278,8 +1279,8 @@
       "sell": 0.5
     },
     "skilling": {
-      "factor": 0.97718,
-      "asof": "2026-12-28"
+      "factor": 0.97787,
+      "asof": "2026-12-29"
     },
     "record": {
       "closed": 0,
