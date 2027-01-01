@@ -23,6 +23,9 @@ Alt ligger på én side, ovenfra og ned:
   datoen tallet gjelder. Tall som er for gamle telles ikke med, men står for seg
   under «Venter på nye tall». Aldersgrensene står i `MAX_AGE_DAYS` i
   `scripts/export_sugar11.py`.
+- **Hva betyr mest for prisen:** kort oversikt fra en undersøkelse 30.12.2026.
+  Den står i `FOLLOWS` og `LEVEL` i `frontend/app.js` og må oppdateres for hånd.
+  Nåsituasjonen skjules når den er over 100 dager gammel. Brasil-tallet oppdateres selv.
 - **El Niño og sesong:** utviklingen de siste tre årene, og når hvert land høster.
 - **Sukkerfeltene:** plantehelse (målt fra satellitt) mot normalt for årstiden,
   og regn de siste 13 ukene. Trykk på et felt for å se grafene.

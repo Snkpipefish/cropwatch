@@ -194,6 +194,44 @@ function renderDrivers(d) {
     `<li>${r.name}: ${r.asof ? `siste tall gjelder ${short(r.asof)}` : "ingen tall"}</li>`).join("")}</ul>`;
 }
 
+// ---- hva betyr mest ----------------------------------------------------------
+// Undersøkt 30.12.2026. `r` = samvariasjon mellom endringer i pris og driver over
+// 13 uker, 2010–2026, snitt av alle startuker (bedrock.db: Sugar, COT, DEXBZUS,
+// CrudeOil). El Niño: nivå mot prisendring neste 3 mnd (−0,07; 6 mnd: 0,02).
+// Samvariasjon er ikke årsak, og ingen av dem varslet neste ukes pris.
+const FOLLOWS = [
+  { name: "Spekulantene", r: .63, word: "Tett", note: "Kjøper når prisen stiger, varsler den ikke" },
+  { name: "Brasiliansk valuta", r: .33, word: "Litt", note: "Svakere valuta gir ofte lavere pris" },
+  { name: "Oljeprisen", r: .23, word: "Svakt", note: "Dyr olje gjør etanol mer lønnsomt" },
+  { name: "El Niño", r: .07, word: "Nesten ikke", note: "Virker først når avlingen svikter" },
+];
+// Fra fagkilder. `now` gjelder fra `asof` og skjules når det blir for gammelt.
+const LEVEL = [
+  { name: "Nok sukker i verden?", asof: "2026-12-28", now: "Litt for lite: 1 million tonn mangler",
+    src: "Sukkerorganisasjonen ISO", url: "https://www.tradingview.com/news/barchart:bfc849f3b094b:0-brazilian-real-weakness-knocks-sugar-prices-lower/" },
+  { name: "Avlingen i Brasil", live: true, src: "Størst på eksport" },
+  { name: "Avling og regler i India", asof: "2026-12-29", now: "Kjøper sukker fra utlandet",
+    src: "Veksler mellom å selge og kjøpe", url: "https://www.nasdaq.com/articles/ny-sugar-rebounds-india-boosts-sugar-imports" },
+];
+const LEVEL_MAX_DAYS = 100;
+
+function renderWeight(d) {
+  const u = d.unica, brazil = u && !u.error && fresh(d, "unica")
+    ? { asof: u.asof, now: `${nf(Math.abs(u.sugar_production_yoy_pct), 1)} % ${u.sugar_production_yoy_pct < 0 ? "mindre" : "mer"} sukker enn i fjor` } : {};
+  const level = LEVEL.map((x) => x.live ? { ...x, ...brazil } : x);
+  $("weight").innerHTML = `<h2>Hva betyr mest for prisen</h2><div class="two">
+    <div><h3>Avgjør om prisen er høy eller lav</h3><ol class="big">${level.map((x) => {
+      const ok = x.asof && ageDays(x.asof) <= (x.live ? Infinity : LEVEL_MAX_DAYS);
+      return `<li><span class="mute">${x.name}</span><b>${ok ? x.now : "Venter på nye tall"}</b>
+        <span class="mute">${x.url && ok ? `<a href="${x.url}" target="_blank" rel="noopener">${x.src}</a>` : x.src}${ok ? `, ${short(x.asof)}` : ""}</span></li>`;
+    }).join("")}</ol></div>
+    <div><h3>Beveger seg sammen med prisen</h3><ol class="big">${FOLLOWS.map((x) => `<li>
+      <div class="h"><b>${x.name}</b><span>${x.word}</span></div>
+      <div class="bar" aria-hidden="true"><i style="width:${Math.round(x.r * 100)}%"></i></div>
+      <span class="mute">${x.note}</span></li>`).join("")}</ol>
+      <p class="mute">Målt over tre måneder, 2010–2026</p></div></div>`;
+}
+
 // ---- El Niño og sesong ------------------------------------------------------
 function renderEnso(e) {
   const s = e?.series || [];
@@ -312,7 +350,7 @@ async function init() {
   const [d, regions] = await Promise.all([getJson("data/sugar11.json"), getJson("data/regions.json", "/api/regions")]);
   const list = (await Promise.all((regions || []).map(async (region) =>
     ({ region, status: await getJson(`data/${region.id}.json`, `/api/regions/${region.id}/status`) })))).filter((x) => x.status);
-  if (d) { renderPrice(d); renderSignal(d.signal); renderDrivers(d); } else $("driverBand").hidden = true;
+  if (d) { renderPrice(d); renderSignal(d.signal); renderDrivers(d); renderWeight(d); } else $("driverBand").hidden = true;
   renderEnso(list[0]?.status.enso || d?.enso);
   renderCalendar(list);
   renderFields(list);

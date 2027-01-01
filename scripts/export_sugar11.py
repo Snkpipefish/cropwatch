@@ -1,7 +1,8 @@
 """Bygger datagrunnlaget for Sukker no. 11-driverdashbordet.
 
 Leser (alt lokalt, read-only):
-  - bedrock.db        → pris, BRL, etanol (ANP), UNICA, India, COT, bedrock-score/floor
+  - bedrock.db        → pris, BRL, etanol (ANP), UNICA (reserve), India, COT, bedrock-score/floor
+  - MAPA (nett)       → produksjon i Brasil (landbruksdepartementet, hver andre uke)
   - CropWatch data/   → NDVI-anomali (eksportvektet), frost-vakt, vekstsyklus
   - NOAA (nett)       → ENSO/ONI (gjenbruker CropWatch-connectoren)
 
@@ -17,6 +18,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -54,7 +56,10 @@ SEASON_SCORES = [1.0, 1.0, 0.9, 0.7, 0.6, 0.7, 0.8, 0.9, 1.0, 0.9, 0.8, 0.9]
 # drivere med i samlet press – de vises for seg som «venter på nye tall».
 MAX_AGE_DAYS = {
     "price": 6, "brl": 6, "bedrock": 6, "frost": 6, "season": 6,
-    "cot": 16, "ndvi": 35, "ethanol": 45, "unica": 45,
+    "cot": 16, "ndvi": 35, "ethanol": 45,
+    # Reservekilden UNICA kommer opptil 78 dager etter datoen den gjelder, med
+    # opptil to måneder mellom hver (målt høsten 2026).
+    "unica": 140,
     "enso": 110, "india": 120,
 }
 
@@ -212,7 +217,53 @@ def ethanol():
     }
 
 
+MAPA_SIDE = ("https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/"
+             "agroenergia/producao")
+
+
+def parse_mapa(text: str) -> dict:
+    """Siste halvmåned i departementets tabell over samlet produksjon i sesongen.
+
+    Rad: '1ª Dez' + 5 tall for i fjor + 5 for i år (cana, sukker, etanol, ...) +
+    3 endringer i prosent. Halvmåneder som ikke er kommet ennå, mangler tall.
+    """
+    rader = re.findall(r"^\s*[12]ª\s+[A-Z][a-z]{2}\.?((?:\s+[\d.]+){10})((?:\s+-?[\d,]+%){3})\s*$",
+                       text, re.M)
+    dato = re.search(r"Produção em (\d{2})/(\d{2})/(\d{4})", text)
+    sesong = re.search(r"Safras (\d{4}/\d{4})", text)
+    if not rader or not dato:
+        raise ValueError("fant ikke tallene i rapporten fra departementet")
+    tall = [int(x.replace(".", "")) for x in rader[-1][0].split()]
+    # Regnes ut selv og kontrolleres mot rapporten, så feil kolonne oppdages.
+    crush, sugar = (100 * (tall[i + 5] / tall[i] - 1) for i in (0, 1))
+    oppgitt = [float(x.strip("%").replace(",", ".")) for x in rader[-1][1].split()]
+    if abs(crush - oppgitt[0]) > .02 or abs(sugar - oppgitt[1]) > .02:
+        raise ValueError("tallene fra departementet stemmer ikke med prosentene")
+    d, m, y = dato.groups()
+    return {"asof": f"{y}-{m}-{d}", "source": "MAPA", "crop_year": sesong and sesong[1],
+            "sugar_production_yoy_pct": round(sugar, 2), "crush_yoy_pct": round(crush, 2)}
+
+
+def mapa() -> dict:
+    """Sukkerproduksjon i hele Brasil fra landbruksdepartementet, hver andre uke."""
+    import httpx
+    kw = {"headers": {"User-Agent": "Mozilla/5.0"}, "timeout": 40, "follow_redirects": True}
+    side = httpx.get(MAPA_SIDE, **kw).raise_for_status().text
+    lenker = re.findall(r'href="(https://www\.gov\.br/agricultura/[^"]*DADOSACUMULADOS_(\d{2})(\d{2})(\d{4})\.pdf)"', side)
+    if not lenker:
+        raise ValueError("fant ingen rapport hos departementet")
+    url = max(lenker, key=lambda x: (x[3], x[2], x[1]))[0]
+    pdf = httpx.get(url, **kw).raise_for_status().content
+    return parse_mapa(subprocess.run(["pdftotext", "-layout", "-", "-"], input=pdf,
+                                     capture_output=True, check=True, timeout=60).stdout.decode())
+
+
 def unica():
+    """Produksjon i Brasil. Departementet først, UNICA (via bedrock) som reserve."""
+    try:
+        return mapa()
+    except Exception as e:  # noqa: BLE001
+        print(f"  Departementet utilgjengelig ({type(e).__name__}: {e}) – bruker UNICA.")
     with bcon() as c:
         cols = [x[1] for x in c.execute("PRAGMA table_info(unica_reports)").fetchall()]
         row = c.execute(
@@ -223,6 +274,7 @@ def unica():
     asof = datetime.strptime(d["position_date"], "%d/%m/%Y").date().isoformat()
     return {
         "asof": asof,
+        "source": "UNICA",
         "period": d.get("period"),
         "crop_year": d.get("crop_year"),
         "mix_sugar_pct": d.get("mix_sugar_pct"),
