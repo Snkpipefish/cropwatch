@@ -1,5 +1,6 @@
 {
-  "built_utc": "2027-01-01T06:26:19+00:00",
+  "built_utc": "2027-01-01T16:59:23+00:00",
+  "built_by": "cloud",
   "max_age_days": {
     "price": 6,
     "brl": 6,
@@ -1026,34 +1027,11 @@
     ]
   },
   "brl": {
-    "asof": "2026-12-31",
+    "asof": "2027-01-01",
     "source": "Yahoo",
-    "usdbrl": 5.7166,
-    "chg_5d_pct": 1.03,
-    "pct_3y": 83.4
-  },
-  "ethanol": {
-    "asof": "2026-11-30",
-    "eth_brl_liter": 4.32,
-    "ratio_pct_3y": 71.0
-  },
-  "unica": {
-    "asof": "2026-12-16",
-    "source": "MAPA",
-    "crop_year": "2026/2027",
-    "sugar_production_yoy_pct": -7.5,
-    "crush_yoy_pct": 2.33
-  },
-  "india": {
-    "asof": "2026-08-01",
-    "exports_12m_yoy_pct": -0.5
-  },
-  "cot": {
-    "asof": "2026-12-21",
-    "mm_net": 128215,
-    "open_interest": 1109433,
-    "pct_52w": 64.7,
-    "extreme": false
+    "usdbrl": 5.7054,
+    "chg_5d_pct": 1.07,
+    "pct_3y": 82.6
   },
   "enso": {
     "asof": "2026-10-01",
@@ -1187,6 +1165,29 @@
     "phase": "Vekst (regnsesong)",
     "score": 1.0,
     "month": 1
+  },
+  "ethanol": {
+    "asof": "2026-11-30",
+    "eth_brl_liter": 4.32,
+    "ratio_pct_3y": 71.0
+  },
+  "unica": {
+    "asof": "2026-12-16",
+    "source": "MAPA",
+    "crop_year": "2026/2027",
+    "sugar_production_yoy_pct": -7.5,
+    "crush_yoy_pct": 2.33
+  },
+  "india": {
+    "asof": "2026-08-01",
+    "exports_12m_yoy_pct": -0.5
+  },
+  "cot": {
+    "asof": "2026-12-21",
+    "mm_net": 128215,
+    "open_interest": 1109433,
+    "pct_52w": 64.7,
+    "extreme": false
   },
   "bedrock": {
     "asof": "2027-01-01",
