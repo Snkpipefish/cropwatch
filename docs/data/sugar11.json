@@ -1,6 +1,5 @@
 {
-  "built_utc": "2027-01-01T22:34:35+00:00",
-  "built_by": "cloud",
+  "built_utc": "2027-01-02T06:32:20+00:00",
   "max_age_days": {
     "price": 6,
     "brl": 6,
@@ -1027,11 +1026,34 @@
     ]
   },
   "brl": {
-    "asof": "2027-01-01",
+    "asof": "2026-12-31",
     "source": "Yahoo",
-    "usdbrl": 5.7054,
-    "chg_5d_pct": 1.07,
-    "pct_3y": 82.6
+    "usdbrl": 5.7166,
+    "chg_5d_pct": 1.03,
+    "pct_3y": 83.4
+  },
+  "ethanol": {
+    "asof": "2026-11-30",
+    "eth_brl_liter": 4.32,
+    "ratio_pct_3y": 71.0
+  },
+  "unica": {
+    "asof": "2026-12-16",
+    "source": "MAPA",
+    "crop_year": "2026/2027",
+    "sugar_production_yoy_pct": -7.5,
+    "crush_yoy_pct": 2.33
+  },
+  "india": {
+    "asof": "2026-08-01",
+    "exports_12m_yoy_pct": -0.5
+  },
+  "cot": {
+    "asof": "2026-12-28",
+    "mm_net": 116659,
+    "open_interest": 1101819,
+    "pct_52w": 60.8,
+    "extreme": false
   },
   "enso": {
     "asof": "2026-10-01",
@@ -1153,41 +1175,18 @@
     }
   },
   "frost": {
-    "asof": "2027-01-01",
+    "asof": "2027-01-02",
     "window_active": false,
-    "min_temp_14d": 20.3,
+    "min_temp_14d": 20.2,
     "coldest_date": "2026-12-28",
     "frost_days_30d": 0,
     "threshold_c": 3.0
   },
   "season": {
-    "asof": "2027-01-01",
+    "asof": "2027-01-02",
     "phase": "Vekst (regnsesong)",
     "score": 1.0,
     "month": 1
-  },
-  "ethanol": {
-    "asof": "2026-11-30",
-    "eth_brl_liter": 4.32,
-    "ratio_pct_3y": 71.0
-  },
-  "unica": {
-    "asof": "2026-12-16",
-    "source": "MAPA",
-    "crop_year": "2026/2027",
-    "sugar_production_yoy_pct": -7.5,
-    "crush_yoy_pct": 2.33
-  },
-  "india": {
-    "asof": "2026-08-01",
-    "exports_12m_yoy_pct": -0.5
-  },
-  "cot": {
-    "asof": "2026-12-21",
-    "mm_net": 128215,
-    "open_interest": 1109433,
-    "pct_52w": 64.7,
-    "extreme": false
   },
   "bedrock": {
     "asof": "2027-01-01",
@@ -1223,47 +1222,40 @@
     "close": 17.0,
     "active": null,
     "ai": {
-      "made_utc": "2027-01-01T06:26:43+00:00",
+      "made_utc": "2027-01-02T06:32:42+00:00",
       "model": "claude-sonnet-5-6",
-      "read": 106,
+      "read": 103,
       "side": "wait",
       "confidence": "middels",
-      "reason": "Indias tollfrie import av råsukker støtter prisen, men alene tilsier den neppe en bevegelse på minst fem prosent.",
+      "reason": "Tollfri import til India støtter prisen, men høyere indisk produksjon trekker motsatt vei, så det er ikke grunnlag for å vente en klar bevegelse på minst 5 prosent.",
       "news": [
         {
-          "text": "India tillater tollfri import av råsukker til 31. juli 2027",
+          "text": "India gir tollfri import av råsukker til juli 2027",
           "effect": 1,
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0k1VklXMkVobHBvT2ZVV3p0M0tSYXhWbE02Q1RqUFRiUDZZMllkYmU4SmF2Nk5kX1pGVnE0MjRyS1lwOEwzd1VNTlhnejdjcGNJQXkzUHJ6aENrbHI3MkRTWnVJQTdNMkdudnFLNHh2MU9IN25SRERydzVsX2hiZjdWT3czaWgyNkg1bE54NkdlTlNRYUtKWWwwRXpfT0RydDN4ZGlUV3FNelM3U0NET1pmNkVUZkFPUXVsdzRYNmd2enFLUU9J0gHMAUFVX3lxTFBmUVY5Nm5tYmtrY2ptVmI0aUlYZUI2cGpqTE1yVTBvZ2lmYXN2S2c1bXNsOUtJTlVRbDVYRFVvWGI4U1BEQUUtVThBRDUxTzJuRERYSXhpSkRiZlBKRURyVkVnYlp0am8wUVhNUTZ3OXltaG9mYXlvMzR6SVVyRjJwRWptN2ZYNVNkQ3BIbkIyd19LZUhYbEVab1RYQWNYQVYwS0NHby0wSEd6Ukx1ZzlWaWNzWF9YVHJwcVg3Z3lSaGl1cmNSczVZeVRKQw?oc=5",
-          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMTY0M1dFNjVtU3VxcDFNbG8xalp6RXZCZUEwWnNwdnJ2QncxUjBibXVIenBSRXlicnVRV1REQ1FMUFlCa2dMbEhoQmtuZnUwMnhRZ1QyUnpnSnljWGVJcG9LdFUxZ0tjQkpjQlZFM0RxM0hyOVlldlVuWFpLaUp1VHdweWVKSnJ2Q0liMlY3Vi05THZmOS1SbXk0UXZ3RXZUQ1Uzb3VfY1VrVlF0X3JPWmlISFFMamtPSFVteU9DNVlxTFkzSHJJV1dsalh0OVZ1VW5NU2VOcG9Yb3o40gHiAUFVX3lxTE90Z0MxNlBFM1hFaW1teDAtcEhZNVJydU1vVjl4anlaSU02WFJhT1ZpWTNlVHVBZFJZNnp0czNYczhGbVotNHpsRkhRdnRlUEYyWUZ2VF91YmExbGwwWUU2cHMwTjdwMzVmYldVZ1hYejlyWlhqSWljT1J3T2gzb2Z2dkU1bUY4Z0pxZ3BfUXZHOHpSbDNnZ2dDanhvb1RkN1NrMHd1dkF6aXFmanlNUzQyYW44a091WEFxek8wSy0zOFJhMkdneDJEdVoxY0JBTDh3UVJXdlB0dHVrLTdkUnNlQ3c?oc=5",
+          "source": "The Economic Times",
           "date": "2026-12-31"
         },
         {
-          "text": "Indias sukkerproduksjon er opp 19 prosent hittil i sesongen",
+          "text": "Indias import kan nå 3 millioner tonn",
+          "effect": 1,
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMk1VTzFxaTY2UTdJQWQza3VrMGVwcEVtWWliVTZRUGZzU0IyUllmVFRpU2F3TFhtU0tYVnliOFVGTkladWptdkFGRmYxbXB3N1MzeFpPYW5takk2MWtmVlN4bmFFVGhqOHJhMWJBbWg1ZWlxRkRUNThETHhGUlZNeHVUc3NISC1GSDNuNWpDdG5qZng3VXAyQnh5WTBoZkhhMzZVZ1hVaG9YZ1c5SndVV1pMLWx6akx3ZFhTMTJFSUpYdm9LYVg4cmpJbEdDVDI3SEszaVNzOTY2QdIB3wFBVV95cUxNUXRzeXFlblJMNmRqdVVZQjFJTGNOS1hVVE9FS2pfaHA1azN0Vlh5TFNEeWFCSW1pWHNJbGVYSlVIY1otZlFKWXVmSldQTGFyc1NuaFRjZk9vVnl3THVZenB1Y0FYUk9TMkU3VHZXbXFudjlIcjhnQlYxMUktS19DYi1fQnJQbEw2bkFDQVd2VzlkeVBjYlZaVmNCckNhNnJXbERGcFA5YWEyZWpjV210di1TMTBnUl9WWnNGRG8wclhPOHdQc2FFS2xjaG5hVDlHM1NZYVBvRW1CTG0wbllZ?oc=5",
+          "source": "Business Standard",
+          "date": "2027-01-01"
+        },
+        {
+          "text": "Indisk sukkerproduksjon opp 19 prosent så langt i sesongen",
           "effect": -1,
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVIwVVhxbE4wZXpSSkJYYTRIZDB1LWhjMzB2LTlZc21TQXBaQXFUVjQtZTk2a0NlcEs2Sk40NXNEbmhCbkpoaHJOWmFkWkNyZnNFYkxBTG1JNHpyUGxiM2c0SXVpOW8xUjZ3ekwtMDFvcDlLbjlnZzc5T1BpNEdFMHFjWWdiRG9XbktCSDU3LVNvSGx3aWd3M3NhRktud0taNXlFNnFBUUpWdkpNREZFLXNkVkg0Z9IBuwFBVV95cUxOTDJnazN0TTdLNE9nOGp6WmlrVnE5Wm5VbmlrNV85SlIwdGtuZkZ5bTdHOElzRU9KNnk4TjR2Q2dTbFc5d212LU01YmN2RDNvbVh2WngyNFlfVGliNHRPMUVVMG53TENmYUpSaGtHNTNscnVtOWx3eWVRQjREbXhwYmN1UDJUM1dVWkNfN2txZ0g4bC1VSDhwOTVCa0x0WFczNU03Vy1iSFdITmg1amdpYlBTOFpXTW5HYmI4?oc=5",
           "source": "RuralVoice",
           "date": "2026-12-31"
         },
         {
-          "text": "Rekordproduksjon i Brasil 2027/28 kan redusere underskuddet i verden",
-          "effect": -1,
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc1RmVVdmMC1kVl9saF9Xbzc2NklyYWJwRlJsMVBER3BBVWxHYk1SbUdyaC13cXBoQWZLdlJ6OV85Q1YwYW9WTGlVRE9ia2pfVGQ0Smtyc2ZNdFAxRzJ5d2lOVU1tSkJpck54VUppbU9mZUp2bE9oSVBBTW55YWdBcWJHT0M0OFhnTDYwNE9OaFBjUjFjTkhDS0FGSEQtVmQwY3BQQTFpM1BKazYxQncwZzVHM0Fqb3gzTVR1UlVwRE03WmhaZm01dXBEb1EyYXZLVWVuZHV4Sy3SAecBQVVfeXFMT3FtRm5mbE1YUEI3N0pWUmVKZkJQOTBPTHFkVUFuVXpCbVZMaXg1d2xUbUlBQUNfbEtBVEZyZ3dIS0gwSmJNTzEySnQtdXJ0T1k1a2xPSGpqc2MtQ1FQaVJBMVZsUEFpQ1N3d3NxN1BLajZKY3hiX19aUG5JN0JFRkIwMUI5cnVXZXpuUVJONDZyNG1aRjB6dFpsLVdRcDlSX2NVVndqaUlnQW1sSWJJQmFHYmU2bzhKZlJoUHlPd3lLRUZYWjVKT0VkSjZnTXBJd1o3X293UExEd3NkXzNqWmVlcFl0VTRz?oc=5",
-          "source": "Globo Rural",
-          "date": "2026-12-29"
-        },
-        {
-          "text": "Indisk bransjeforening venter 5 prosent lavere sukkerproduksjon",
-          "effect": 1,
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWZ3SENaY3pmSHUzWGZ1MTZhVTcxV3hudmd2OXpTRVJSZmpORmd5bVZjbEJoVzlNVVhWZWZPdHc4VHFIQ0dsRDJ2akUtelRBTllkY05xbDI2OThka3VXY1p1MFE5N1ZXWU9RazVLZHJTU2ZBV0RiSVU3VllXR0MxV2dQTzB3TVFEUEFiSGNQNU9pTG0zMHpfS3JqX0lFVDB4RzVldk5tNktTZm5Fc1RpTTJEUjRZc1NtMXVBWmtfeWlxamlHdHZhVTJHWTN3eXFi?oc=5",
-          "source": "AgroSpectrum India",
-          "date": "2026-12-29"
-        },
-        {
-          "text": "Svakere brasiliansk valuta og olje presset sukkerprisen",
-          "effect": -1,
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTgtX2VzSENKdVVwcWIwZXBhT25VRF96SUMzaGl1b0lUVWtidFNIVnlwVzN6cjFnSW9kS3QzWVNUaHEwaHp2WGx2a3dHYXd1cTB5Znd6b0YxaDNZNGdVYzNsUmIwMkhMV0dnRVAzTkNwVVZqNUFVOENIaThHNWNCN2JDellSSzhURDR6MjkyV0JCUVdrLXZDZ25lYkV6dDBKTFpETmdsVmJ2MmJlakE?oc=5",
-          "source": "Barchart.com",
-          "date": "2026-12-30"
+          "text": "Brasil: mer etanol tidlig i desember, men lavere lager",
+          "effect": 0,
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMEZRWHNlYk5DRnN1SFE1bTR2Y0xiUDhPNWh4VV9Vci1obVV0Ul9mdUx4V3dlYW1TbkFnRGxUQ1FJUS15dEtiMi1sMW53RlhzTFU0Nmc4alowYjNmX0VMa2gxeG9Zay1haE5hSFJRWVAxaTBBeTZGQ1lWQ0RHSnQzWGluZ3Vyd0NNYXZHMU5XbXZLM3VvRUtlRHdET3Bua2FPcjBocUZyRkN5dllxbGNhZ2hpZ3lrUjJYQ3lkSDRXYWRqanVXU3ZKNU9LTEFRTUhTVVJ6MDdZQjBqY28?oc=5",
+          "source": "CPG Click Petróleo e Gás",
+          "date": "2026-12-31"
         }
       ]
     },
